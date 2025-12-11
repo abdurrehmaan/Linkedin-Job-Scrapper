@@ -1,0 +1,45 @@
+2025-09-28 04:34:08 | INFO | run args: Namespace(keywords='AI/ML Engineer', location='Islamabad, Pakistan', minutes=60, max_jobs=100, tpr_seconds=3600, storage_state=None)
+2025-09-28 04:34:08 | INFO | target URL: https://www.linkedin.com/jobs/search?keywords=AI/ML%20Engineer&location=Islamabad%2C%20Pakistan&f_TPR=r3600&origin=JOB_SEARCH_PAGE_SEARCH_BUTTON
+2025-09-28 04:34:11 | INFO | navigating to jobs page (headless)…
+2025-09-28 04:41:50 | INFO | run args: Namespace(keywords='AI/ML Engineer', location='Islamabad, Pakistan', minutes=60, max_jobs=100, tpr_seconds=3600, storage_state=None)
+2025-09-28 04:41:50 | INFO | target URL: https://www.linkedin.com/jobs/search?keywords=AI/ML%20Engineer&location=Islamabad%2C%20Pakistan&f_TPR=r3600&origin=JOB_SEARCH_PAGE_SEARCH_BUTTON
+2025-09-28 04:41:52 | INFO | navigating to jobs page (headless)…
+2025-09-28 04:42:53 | WARNING | no known results container detected (continuing anyway)
+2025-09-28 04:42:53 | INFO | scrolling to load more…
+2025-09-28 04:43:03 | INFO | wrote debug_jobs.html
+2025-09-28 04:43:03 | INFO | selector 'li.jobs-search-results__list-item' -> 0 nodes
+2025-09-28 04:43:03 | INFO | selector 'div.job-card-container' -> 0 nodes
+2025-09-28 04:43:03 | INFO | selector 'div.base-card' -> 0 nodes
+2025-09-28 04:43:03 | INFO | kept after recency filter (≤ 60 min): 0
+2025-09-28 04:43:03 | INFO | wrote linkedin_jobs.json (count=0)
+2025-09-28 04:43:03 | INFO | wrote linkedin_jobs.csv (count=0)
+2025-09-28 04:43:03 | INFO | done.
+2025-09-28 04:51:48 | INFO | run args: Namespace(keywords='AI/ML Engineer', location='Islamabad, Pakistan', minutes=60, max_jobs=100, tpr_seconds=3600, storage_state=None)
+2025-09-28 04:51:48 | INFO | target URL: https://www.linkedin.com/jobs/search?keywords=AI/ML%20Engineer&location=Islamabad%2C%20Pakistan&f_TPR=r3600&origin=JOB_SEARCH_PAGE_SEARCH_BUTTON
+2025-09-28 04:51:50 | INFO | navigating to jobs page (headless)…
+2025-09-28 04:52:44 | WARNING | no known results container detected (continuing anyway)
+2025-09-28 04:52:44 | INFO | scrolling to load more…
+2025-09-28 04:52:52 | INFO | wrote debug_jobs.html
+2025-09-28 04:52:52 | INFO | list selector 'li.jobs-search-results__list-item' -> 0 nodes
+2025-09-28 04:52:52 | INFO | list selector 'div.job-card-container' -> 0 nodes
+2025-09-28 04:52:52 | INFO | list selector 'div.base-card' -> 0 nodes
+2025-09-28 04:52:53 | INFO | final collected jobs (≤ 60 min): 0
+2025-09-28 04:52:53 | INFO | wrote linkedin_jobs_detailed.json (count=0)
+2025-09-28 04:52:53 | INFO | wrote linkedin_jobs.csv (count=0)
+2025-09-28 04:52:53 | INFO | === BEGIN JOB ARRAY ===
+2025-09-28 04:52:53 | INFO | []
+2025-09-28 04:52:53 | INFO | === END JOB ARRAY ===
+2025-09-28 04:52:53 | INFO | done.
+2025-09-28 04:57:19 | INFO | run args: Namespace(keywords='AI/ML Engineer', location='Islamabad, Pakistan', minutes=60, max_jobs=100, tpr_seconds=3600, storage_state=None)
+2025-09-28 04:57:20 | INFO | search URL: https://www.linkedin.com/jobs/search?keywords=AI/ML%20Engineer&location=Islamabad%2C%20Pakistan&f_TPR=r3600&origin=JOB_SEARCH_PAGE_SEARCH_BUTTON
+2025-09-28 04:57:21 | INFO | wrote debug_jobs_search.html
+2025-09-28 04:57:21 | INFO | geoId detected: None
+2025-09-28 04:57:21 | INFO | seeMore GET: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=AI/ML%20Engineer&location=Islamabad%2C%20Pakistan&start=0&f_TPR=r3600
+2025-09-28 04:57:21 | WARNING | seeMore suspicious: status=200 len=26
+2025-09-28 04:57:21 | INFO | final collected jobs (≤ 60 min): 0
+2025-09-28 04:57:21 | INFO | wrote linkedin_jobs_detailed.json (count=0)
+2025-09-28 04:57:21 | INFO | wrote linkedin_jobs.csv (count=0)
+2025-09-28 04:57:21 | INFO | === BEGIN JOB ARRAY ===
+2025-09-28 04:57:21 | INFO | []
+2025-09-28 04:57:21 | INFO | === END JOB ARRAY ===
+2025-09-28 04:57:21 | INFO | done.

@@ -1,0 +1,304 @@
+[
+  {
+    "title": "Front End Engineer",
+    "company": {
+      "name": "Prestige Staffing",
+      "url": "https://www.linkedin.com/company/prestige-staffing"
+    },
+    "location": "New York, NY",
+    "job_link": "https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "1 hour ago"
+    },
+    "job_details": {
+      "description": "JobID: 50569Overview:Join a dynamic Technology team in New York City and be a pivotal part of the innovative low-code platform at a growing FinTech. As a Front End Engineer, you will contribute to the rapid development and deployment of vital business applications for the all customer facing products. We are seeking individuals who are driven by curiosity and thrive on mastering cutting-edge technologies.Responsibilities:Design and develop enterprise applications with a focus on clean and efficient code. Create reusable software components to streamline development processes organization-wide. Lead peer code review sessions and offer guidance to team members, fostering a collaborative environment. Collaborate closely with various cross-functional teams to ensure successful software releases.Required Skills:Bachelor's degree in Computer Science or related field. Minimum of 4 years of JavaScript programming experience. Proficiency in React framework is essential. Demonstrated ability in building responsive web applications compatible across browsers. Experience with TypeScript, RDBMS, and NoSQL databases. Familiarity with Webpack, Babel, linting, and prettier tools. Strong troubleshooting skills for front and back-end systems. Solid grasp of APIs and high-traffic web interface development.Nice to Have Skills:Previous exposure to Progressive Web Apps and Material design concepts.Preferred Education and Experience:Bachelor's degree in Computer Science or related field. 4+ years of experience in JavaScript programming language.Join our team in New York City and play a key role in shaping the future of financial technology. If you are a tech enthusiast with a passion for innovation and a desire to excel in a collaborative environment, we encourage you to apply today.Note: The base salary for this role in New York City ranges between $110,000 - $150,000 USD. Please note that this figure may vary based on individual skills and experience levels. As part of our organization, you will have access to a range of competitive employee benefits, including healthcare coverage, a 401(k) plan, life insurance, paid time off, and more.#Dice\n        \n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": "$110,000 - $150,000",
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Mid-Senior level",
+      "employment_type": "Full-time",
+      "industry": "N/A",
+      "job_functions": [
+        "Engineering and Information Technology"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:08:55.343723"
+  },
+  {
+    "title": "Software Engineer",
+    "company": {
+      "name": "Brainzee AI",
+      "url": "https://www.linkedin.com/company/brainzee"
+    },
+    "location": "New Jersey, United States",
+    "job_link": "https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "1 hour ago"
+    },
+    "job_details": {
+      "description": "Company DescriptionBrainzee is an AI-powered tutoring platform transforming how students and institutions learn. We partner with colleges and universities to deliver intelligent study tools directly within their digital classrooms, seamlessly integrated into leading Learning Management Systems (LMS) like Canvas through LTI standards. By combining adaptive AI algorithms with proven study methods, Brainzee provides personalized tutoring, real-time insights, and measurable results at scale. Our mission is to make smarter education accessible everywhere—empowering students, supporting educators, and shaping the future of learning.Role Overview:We are seeking a Full-Stack Software Engineer who can work across both the frontend (Next.js) and backend to build and scale Brainzee’s core platform. You’ll play a key role in shaping the user experience, designing robust backend systems, and collaborating closely with leadership to bring Brainzee’s vision to life.Responsibilities:Frontend (Next.js / React)Build responsive, user-friendly interfaces with Next.js.Optimize application performance for speed and scalability.Collaborate with designers to implement clean and functional UI.Backend (Node.js / API Development)Develop and maintain server-side logic and APIs (REST/GraphQL).Work with databases (SQL/NoSQL) for schema design, queries, and optimization.Implement authentication, authorization, and security best practices.Manage cloud services and deployment pipelines (AWS, Vercel, Firebase).GeneralWrite clean, maintainable, and well-documented code across the stack.Debug, troubleshoot, and resolve issues efficiently.Collaborate cross-functionally with the Brainzee team to align technical work with business needs.Stay current with modern frameworks, tools, and engineering best practices.Qualifications:Strong experience with Next.js, React, and Node.js.Familiarity with database technologies (SQL/NoSQL).Knowledge of API development and integration (REST or GraphQL).Understanding of authentication, authorization, and web security.Experience deploying apps to cloud platforms (AWS, Vercel, or similar).Excellent problem-solving, debugging, and collaboration skills.(Preferred)Bachelor’s/Master’s in Computer Science, IT, or related field (or equivalent experience).6+ years of full-stack development experience.Experience in building and scaling early-stage web applications.What We Offer:Competitive and flexible startup environment with high impact.Company wellness days for rest and recharge.Unlimited vacation days with flexible scheduling.Paid time off for personal and family needs.A company card for work-related expenses.Opportunities for long-term growth and leadership roles.Chance to directly shape the future of AI-powered learning.Salary Range is based on experience: $165,700-$210,000\n\n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Mid-Senior level",
+      "employment_type": "Full-time",
+      "industry": "N/A",
+      "job_functions": [
+        "Engineering and Information Technology"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:09:04.599843"
+  },
+  {
+    "title": "Backend Engineer (New Grad) [32279]",
+    "company": {
+      "name": "Stealth AI Startup",
+      "url": "https://www.linkedin.com/company/stealthaistartup"
+    },
+    "location": "San Francisco Bay Area",
+    "job_link": "https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "38 minutes ago"
+    },
+    "job_details": {
+      "description": "We’re seeking a high-potential backend engineer just out of school, ideally from a top-tier university and with a strong GPA. This is a high-growth opportunity for someone excited to work on impactful engineering challenges from day one. You'll join a small, fast-moving team solving real problems at scale — no red tape, no deadweight.What You'll Do:Build and scale backend services using modern frameworksWrite clean, efficient, and testable codeCollaborate closely with product and engineering leadersShip quickly and iterate based on real-world feedbackWhat We're Looking For:Recent CS graduateHigh GPA and a solid foundation in data structures, algorithms, and systemsPrior internship or project experience with backend development (e.g. Node.js, Go, Python, PostgreSQL, etc.)Passionate, curious, and hungry to grow fast\n\n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Entry level",
+      "employment_type": "Full-time",
+      "industry": "N/A",
+      "job_functions": [
+        "Engineering"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:09:11.741052"
+  },
+  {
+    "title": "Full stack intern",
+    "company": {
+      "name": "Rathnas",
+      "url": "https://www.linkedin.com/company/rathnas"
+    },
+    "location": "United States",
+    "job_link": "https://www.linkedin.com/jobs/view/full-stack-intern-at-rathnas-4307865897",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "11 minutes ago"
+    },
+    "job_details": {
+      "description": "Company DescriptionRathnas is a leading technology company specializing in Website Development, App Development, UI/UX Design, Software Development, E-commerce Solutions, IT Consulting, Cloud Computing Services, IT Support, and Managed Services.Full Stack Developer Internship (Backend + Web/Mobile)We are looking for a self-driven intern to contribute to backend APIs, web applications, and mobile apps. This is a hands-on, paid internship with real ownership of projects from start to finish.Responsibilities:Build backend APIs using Python, Node.js, or Java on AWS.Develop responsive React (TypeScript) web apps.Create cross-platform React Native mobile apps for Android and iOS.Implement CI/CD pipelines for automated testing and deployment.Qualifications:Strong experience in React & React Native.Familiarity with backend development and AWS.Independent, proactive, and capable of executing projects end-to-end.Daily responsibilities:Deploy backend APIs on AWS.Build web app consuming the APIs.Develop mobile apps for iOS and Android.Set up CI/CD for automated deployment.Apply: If you’re passionate about building end-to-end solutions and want hands-on startup-style experience, message your portfolio and github#Internship #FullStackDevelopment #React #ReactNative #AWS #TypeScript #CICD #MobileAppDevelopment #WebDevelopment\n\n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Internship",
+      "employment_type": "Internship",
+      "industry": "N/A",
+      "job_functions": [
+        "Education and Training"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:09:20.996689"
+  },
+  {
+    "title": "Senior Software Engineer in Test",
+    "company": {
+      "name": "Prestige Staffing",
+      "url": "https://www.linkedin.com/company/prestige-staffing"
+    },
+    "location": "Alpharetta, GA",
+    "job_link": "https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "1 hour ago"
+    },
+    "job_details": {
+      "description": "JobID: 50854We’re seeking a highly skilled Senior SDET to join our client's growing engineering team. In this role, you will play a critical part in ensuring the quality, reliability, and performance of their software applications. You will be responsible for designing, developing, and executing robust test plans and scalable automation frameworks to support rapid development cycles and high-quality releases.Key Responsibilities:Design and implement automated test frameworks for UI and API layers.Develop comprehensive test strategies and test plans based on product requirements and architecture.Automate testing of RESTful APIs and front-end applications using Selenium WebDriver or similar tools.Collaborate with developers, DevOps, and product teams to ensure smooth CI/CD integration and fast feedback loops.Analyze and troubleshoot test failures and identify root causes quickly and effectively.Continuously improve the efficiency and reliability of the QA process.Leverage AWS services to build and run tests in cloud environments and support scalability testing.Qualifications:5+ years of experience in software testing, including automation and test framework development.Proficiency in Java, Python, C#, or similar programming languages.Strong hands-on experience with Selenium WebDriver, TestNG, JUnit, or equivalent tools.Experience testing RESTful APIs using Postman, REST Assured, or similar tools.Familiarity with AWS cloud services and infrastructure testing.Experience with version control (Git), CI/CD pipelines (Jenkins, GitHub Actions, etc.), and defect tracking tools (JIRA).Solid understanding of software development and testing best practices in agile environments.Preferred:Exposure to performance testing, security testing, or contract testing (e.g., Pact).Experience with Docker, Kubernetes, or other container orchestration tools.ISTQB certification or similar is a plus.\n\n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Mid-Senior level",
+      "employment_type": "Full-time",
+      "industry": "N/A",
+      "job_functions": [
+        "Engineering and Information Technology"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:09:30.066897"
+  },
+  {
+    "title": "Software Engineer 1 with AWS & Python - Chicago, IL OR Reston, VA",
+    "company": {
+      "name": "Comcast",
+      "url": "https://www.linkedin.com/company/comcast"
+    },
+    "location": "Chicago, IL",
+    "job_link": "https://www.linkedin.com/jobs/view/software-engineer-1-with-aws-python-chicago-il-or-reston-va-at-comcast-4305304788",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "11 minutes ago"
+    },
+    "job_details": {
+      "description": "FreeWheel, a Comcast company, provides comprehensive ad platforms for publishers, advertisers, and media buyers. Powered by premium video content, robust data, and advanced technology, we’re making it easier for buyers and sellers to transact across all screens, data types, and sales channels. As a global company, we have offices in nine countries and can insert advertisements around the world.Job SummaryWe’re looking for a Software Engineer I to join our team supporting FreeWheel platforms. In this role, you’ll ensure the availability, performance, and scalability of large-scale distributed systems while driving automation, reliability, and operational excellence. You’ll collaborate with engineering teams, vendors, and client services to deliver robust technical solutions for some of the most high-profile live events in the industry.Job DescriptionWhat You’ll DoDesign, analyze, and troubleshoot large-scale distributed systems.Debug and optimize code; automate routine tasks to improve efficiency.Support secure configurations, vulnerability remediation, and incident response.Collaborate on software release cycles, including planning, testing, and monitoring.Ensure smooth operations during critical live events (e.g., Super Bowl, Olympics).Develop automation tools and scripts to streamline processes.Partner with engineering teams to identify and implement process improvements.Follow and promote adherence to operational procedures and best practices.What We’re Looking For0 years of software development experience.Coding and debugging skills in Python, Go, Ruby on Rails, C/C++, or Java.Experience developing and debugging server-side applications or web services.Familiarity with cloud environments (AWS preferred) and services like VPC, EC2, S3, IAM is a plus.Knowledge of SDLC tools (Git, Jenkins) and basic Linux administration.Understanding of database structures and SQL.Exposure to infrastructure-as-code principles.Basic data analytics skills (e.g., pivot tables).Bachelor’s degree in Computer Science or equivalent experience.Nice to HaveStrong communication skillsDetail-oriented and comfortable working in a global team.Employees At All Levels Are Expected ToUnderstand our Operating Principles; make them the guidelines for how you do your job.Own the customer experience - think and act in ways that put our customers first, give them seamless digital options at every touchpoint, and make them promoters of our products and services.Know your stuff - be enthusiastic learners, users and advocates of our game-changing technology, products and services, especially our digital tools and experiences.Win as a team - make big things happen by working together and being open to new ideas.Be an active part of the Net Promoter System - a way of working that brings more employee and customer feedback into the company - by joining huddles, making call backs and helping us elevate opportunities to do better for our customers.Drive results and growth.Support a culture of inclusion in how you work and lead.Do what's right for each other, our customers, investors and our communities.DisclaimerThis information has been designed to indicate the general nature and level of work performed by employees in this role. It is not designed to contain or be interpreted as a comprehensive inventory of all duties, responsibilities and qualifications.Comcast is an equal opportunity workplace. We will consider all qualified applicants for employment without regard to race, color, religion, age, sex, sexual orientation, gender identity, national origin, disability, veteran status, genetic information, or any other basis protected by applicable law.SkillsPlanning; Software Design; New SoftwareSalaryPrimary Location Pay Range: $77,167.53 - $115,751.29Comcast intends to offer the selected candidate base pay within this range, dependent on job-related, non-discriminatory factors such as experience. The application window is 30 days from the date job is posted, unless the number of applicants requires it to close sooner or later.Base pay is one part of the Total Rewards that Comcast provides to compensate and recognize employees for their work. Most sales positions are eligible for a Commission under the terms of an applicable plan, while most non-sales positions are eligible for a Bonus. Additionally, Comcast provides best-in-class Benefits to eligible employees. We believe that benefits should connect you to the support you need when it matters most, and should help you care for those who matter most. That’s why we provide an array of options, expert guidance and always-on tools, that are personalized to meet the needs of your reality – to help support you physically, financially and emotionally through the big milestones and in your everyday life. Please visit the compensation and benefits summary  on our careers site for more details.EducationBachelor's DegreeWhile possessing the stated degree is preferred, Comcast also may consider applicants who hold some combination of coursework and experience, or who have extensive related professional experience.Relevant Work Experience0-2 Years\n        \n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Entry level",
+      "employment_type": "Full-time",
+      "industry": "N/A",
+      "job_functions": [
+        "Engineering"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:09:40.143449"
+  },
+  {
+    "title": "Développeur Python",
+    "company": {
+      "name": "Levata Canada",
+      "url": "https://ca.linkedin.com/company/levata-canada",
+      "company_size": "N/A",
+      "headquarters": "N/A",
+      "founded": "N/A",
+      "industry": "N/A",
+      "website": "N/A",
+      "company_type": "N/A"
+    },
+    "location": "Paris, VA",
+    "job_link": "https://www.linkedin.com/jobs/view/d%C3%A9veloppeur-python-at-levata-canada-4305302771",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "15 minutes ago"
+    },
+    "job_details": {
+      "description": "En votre qualité de Développeur Python (H/F), vous intervenez chez l’un de nos clients basé en Ile-de-France.Rattaché(e) au Pôle R&D, vous serez amené(e) à réaliser des missions variées portant sur le traitement de données financières.Votre MissionStandardisation et certification de la donnéeCalcul de métriques de risques inhérents aux investissements de notre clientRestitution de la donnée via plusieurs APIs pour la rédaction de rapports sous Power BIRéalisation de testsRevue des modèles et suivi des résultats avec l’ensemble des équipesEncadrement d’un Développeur Front-End junior dans la réalisation de ses différentes missions (définition de la maquette, implémentation au niveau Front-End, …)Environnement TechniqueLangage : Python (l’application web ayant été développée sous le framework web DJANGO)Librairies annexes utilisées majoritairement : numpy, pandas, django rest-frameworkOutil de viersonning : GitHubVotre ProfilVous êtes issu(e) d’une formation Bac +5 (école d’ingénieur ou école d’informatique) avec une spécialisation en informatiqueVous justifiez de minimum 4 ans d’expérience sur un poste similaire : développement de site web, développement de solutions orientées traitement de données (idéalement de données financières), mise en place de bases de données relationnelles, …Vous avez de bonnes connaissances sur les bases de données relationnelles (MySQL de préférence)Votre autonomie, votre force de proposition, votre dynamisme ainsi que vos qualités d’analyse, de synthèse et votre aisance relationnelle seront autant d’atouts pour contribuer à votre épanouissement sur ce poste !Intéressé(e) par le poste ? Transmettez-nous votre CV par email à recrutement@i-fihn.com, en veillant à mentionner l’intitulé de l’annonce.Qui sommes-nous ?Fondé en 2006 par des professionnels des marchés financiers et du conseil, i-Fihn Consulting est un cabinet de conseil spécialisé en Finance de Marché, Gestion des Risques et Ingénierie Financière.i-Fihn Consulting accompagne ses clients, Banques de Financement et d’Investissement, Asset Managers, Dépositaires et Chambres de Compensation, dans l’évolution de leur organisation, de leurs processus et de leurs outils.Fort de sa connaissance des métiers de la Finance et de son expertise sur les activités de Risques, Front-Office, Conformité et Ingénierie Financière, i-Fihn Consulting offre à ses clients une analyse pointue de leurs besoins actuels et futurs, ainsi qu’un accompagnement de proximité dans la réalisation de leurs projets.Partagez ! LinkedIn Facebook Twitter Email Print\n\n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": "recrutement@i-fihn.com",
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Mid-Senior level",
+      "employment_type": "Full-time",
+      "industry": "N/A",
+      "job_functions": [
+        "Engineering and Information Technology"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:09:49.399933"
+  },
+  {
+    "title": "C# Developer - Front Office Trading Desk",
+    "company": {
+      "name": "INFOTRON",
+      "url": "https://www.linkedin.com/company/infotronsolutions"
+    },
+    "location": "Manhattan, NY",
+    "job_link": "https://www.linkedin.com/jobs/view/c%23-developer-front-office-trading-desk-at-infotron-4305316413",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "15 minutes ago"
+    },
+    "job_details": {
+      "description": "We’re seeking a highly skilled C# Developer to join our Front Office Technology Team supporting real-time trading operations at a leading hedge fund. You’ll work directly with portfolio managers, traders, and quants to build and optimize mission-critical systems.This is a hybrid role, with an expectation to be on-site in our Manhattan office at least 3 days per week, collaborating closely with trading teams in a fast-paced, high-impact environment.Key ResponsibilitiesDesign, develop, and maintain high-performance C# applications for trade execution, pricing, and risk analyticsBuild and enhance real-time data pipelines, market data handlers, and FIX connectivityCollaborate with traders and PMs to translate trading strategies into robust, scalable toolsOptimize latency-sensitive components and ensure system reliability under market stressIntegrate with OMS/EMS platforms and contribute to trade lifecycle automationSupport production systems and troubleshoot live trading issues with urgency and precisionRequired Skills & Experience5+ years of hands-on experience in C#/.NET development, ideally in a trading or financial environmentStrong understanding of multithreading, low-latency programming, and performance tuningExperience with market data feeds, FIX protocol, and trading APIsFamiliarity with SQL Server, messaging systems (e.g., RabbitMQ, Kafka), and distributed architecturesExcellent communication skills and ability to work in a fast-paced, front-office settingBonus: Exposure to equities, derivatives, or FX trading desksNote for Applicants: The hedge fund industry is fast-paced and high-pressure, demanding technical expertise and financial acumen. Expect long hours, rapid problem-solving, and continuous learning. The rewards include competitive compensation and the opportunity to work on cutting-edge technology at a Hedge Fund.If you thrive in a dynamic environment and are passionate about finance and technology, we encourage you to apply.\n\n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Mid-Senior level",
+      "employment_type": "Full-time",
+      "industry": "N/A",
+      "job_functions": [
+        "Engineering and Information Technology"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:09:57.223744"
+  },
+  {
+    "title": "Early Career - System Integration Engineer",
+    "company": {
+      "name": "Epiroc",
+      "url": "https://se.linkedin.com/company/epiroc",
+      "company_size": "N/A",
+      "headquarters": "N/A",
+      "founded": "N/A",
+      "industry": "N/A",
+      "website": "N/A",
+      "company_type": "N/A"
+    },
+    "location": "Garland, TX",
+    "job_link": "https://www.linkedin.com/jobs/view/early-career-system-integration-engineer-at-epiroc-4305314436",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "1 hour ago"
+    },
+    "job_details": {
+      "description": "United in Performance. Inspired by Innovation. Location:Garland, TXWork Type: This is a hybrid position. The role will begin with an in-person onboarding period, working onsite Monday through Friday for the first three months. After this initial period, the position transitions to a hybrid schedule. While hours are not fixed, candidates should be comfortable starting as early as 6.30 AM, especially during their first few months. This flexibility supports collaboration with global teams across multiple time zones and ensures alignment with international project stakeholders.Sponsorship: This opportunity is NOT approved for Visa sponsorship and only candidates who currently have the right to work in the United States of America will be considered.Mission: As a System Integration Engineer, you’ll help bring automation products to life – making them smarter, faster, and more efficient. You’ll work closely with developers, engineers, and global teams to refine, test, and document new technologies that improve safety and performance in mining and infrastructure.The mission as a System Integration Engineer is to ensure improvements, iterations, testing and documentation of automation products in an efficient way within a short time to market. In addition, this position is responsible for refining the requirements, implementation, verification and documentation of the intended and actual behavior of our automation products and reporting opportunities. This will be accomplished by collaborating with Developers, Engineers and other team members before and throughout the development process to efficiently achieve the priorities and goals of the Product Engineers to maximize value to customers and reduce time to market. The mission for Epiroc Surface Division is sustainable profitable growth - to grow to our full potential within core and to expand into adjacent-to-core where the opportunity presents. Our overall mission as Epiroc Drilling Solutions Automation R&D is to pioneer the future of mining by delivering cutting-edge automation technologies that redefine safety, efficiency, and sustainability.Responsibilities: Reduce time to market and increase sustainability of Automation products by improving task preparation, refinement and collaboration. Take ownership of prioritized tasks form the backlog, collaborating within the agile team (Engineers, Testers, Developers, Documentation, Marketing etc.) throughout (Before, During and After) the development cycle to define, refine, implement and verify requirements. Designs and develops products by studying and understanding customer and equipment requirements and researching different solutions. Assesses and calculates the technical features of a project plan to ensure that the systems engineering procedures are operating correctly. Uses computer-assisted design (CAD) software, as needed, to create preliminary and detailed drawings of the physical product. Establishes, configures, tests, and maintains operating systems, application software, networking and system management tools. Prepare Bills of Material (BOM) and provide the purchasing department with specifications for ordering electrical components and assemblies. Developing data driven approach to troubleshoot, verify, understand, report and address field, production, design and development issues and opportunities and make comparisons with similar designs. Version 5.0 Uncontrolled when printed ADSIMS-42-124 Handles product change requests or software requests to modify current product design and complete the product change notice. Focuses on workflows, optimization methods, and risk management tools for given projects. Manage the agile process including Discoveries, Backlog Grooming, Estimation and Retrospective meetings. Participates in a cross-functional team to develop new products, sustain current products, detect problems, implement solutions, assist in operations, and provide aftermarket support. Perform other assignments as instructed by their manager. Requirements: We’re looking for curious, motivated individuals who are excited to learn and collaborate in a global environment. Our ideal candidate is collaborative, enjoys understanding how machines move and work, and is eager to contribute to innovative automation solutions.Minimum Qualifications: Bachelor's degree in Engineering, Computer Science, or a related STEM field 0-2 years of experience in system integration or related role Basic knowledge of software tools required to complete a project Strong problem-solving skills and attention to detail Key Attributes: Excellent communication and collaboration skills Self-motivated, patient, and a strong team player Comfortable working under pressure and managing multiple priorities Flexible and willing to work early hours (as early as 6.30 AM) to support global teams Commitment to Safety and Learning: Demonstrates a strong commitment to health, safety, and environmental standards Eager to learn and apply new technical concepts in a hands-on environment Benefits:  Benefits eligibility begins the 1st of the month after start date  Health care eligibility - including medical, dental, vision, prescription and telemedicine  Wellness program  Employee discounts  Short and long-term disability insurance  Life and AD&D insurance  Flexible Spending Accounts (FSAs) and Health Savings Account (HSA)  Employee Assistance Program  401(k) plan  Direct deposit  Tuition reimbursement program  Paid Vacation Life at Epiroc: We are Epiroc, a leading productivity partner for the mining and infrastructure industries. By joining Epiroc, you can expect an atmosphere of creativity and innovation, 'Dare to Think New.' With innovative technology, we develop and produce innovative drill rigs, rock excavation, and construction tools. The company was founded in Stockholm, Sweden and has passionate people supporting and collaborating with customers in more than 150 countries.  Employment at Epiroc Drilling Solutions LLC is “at-will,” which means that either you or the company can terminate the employment relationship at any time, with or without prior notice, and for any reason not prohibited by statute, in accordance with state and federal guidelines.  All employment continues on that basis.  No supervisor, manager or executive of the company, other than the General Manager in a signed writing, has any authority to alter the foregoing.  Signature of this document serves as acknowledgment of receipt and does not create a contract of employment.    Epiroc Drilling Solutions LLC is an equal opportunity/affirmative action employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law.    Note: This job description is not intended to be an exhaustive list of all duties, responsibilities, or qualifications associated with the job.  Employees are held accountable for all duties of the job.  United. Inspired. Performance unites us, Innovation inspires us, and commitment drives us to keep moving forward. In the 150 countries where you can find Epiroc, we encourage our employees to take ownership of their own development and careers with the support from their leaders. We are committed to giving you every opportunity to succeed in a culture of innovation, diversity and collaboration, combined with a caring atmosphere. Diversity and sustainability are key to grow fresh and innovative ideas and solutions for our customers. Epiroc is a leading manufacturer for the mining and infrastructure industries.  This job posting will remain open until the position is filled.Epiroc is a global productivity partner for mining and construction customers, and accelerates the transformation toward a sustainable society. With ground-breaking technology, Epiroc develops and provides innovative and safe equipment, such as drill rigs, rock excavation and construction equipment and tools for surface and underground applications. The company also offers world-class service and other aftermarket support as well as solutions for automation, digitalization and electrification. Epiroc is based in Stockholm, Sweden, had revenues of more than SEK 60 billion in 2023, and has around 18 200 passionate employees supporting and collaborating with customers in around 150 countries. Learn more at www.epiroc.com.\n        \n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Not Applicable",
+      "employment_type": "Contract",
+      "industry": "N/A",
+      "job_functions": [
+        "Quality Assurance"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:10:07.222830"
+  },
+  {
+    "title": "Sr Software Engineer - (Postgres/Kubernetes/GO/C#) - REMOTE",
+    "company": {
+      "name": "GEICO",
+      "url": "https://www.linkedin.com/company/geico"
+    },
+    "location": "Seattle, WA",
+    "job_link": "https://www.linkedin.com/jobs/view/sr-software-engineer-postgres-kubernetes-go-c%23-remote-at-geico-4306357102",
+    "posted_date": {
+      "datetime": "2025-09-29",
+      "friendly": "27 minutes ago"
+    },
+    "job_details": {
+      "description": "At GEICO, we offer a rewarding career where your ambitions are met with endless possibilities. Every day we honor our iconic brand by offering quality coverage to millions of customers and being there when they need us most. We thrive through relentless innovation to exceed our customers’ expectations while making a real impact for our company through our shared purpose. When you join our company, we want you to feel valued, supported and proud to work here. That’s why we offer The GEICO Pledge: Great Company, Great Culture, Great Rewards and Great Careers.GEICO is seeking a Senior Software Engineer who's passionate about building high-performance, low-latency platforms and applications. You'll be a key player in our engineering transformation, specifically by driving the development of our enterprise-grade Database-as-a-Service (DBaaS) platform for Postgres. This is a fantastic opportunity for a hands-on engineer who thrives on automation and empowering development teams to manage their data with ease.Position DescriptionOur Senior Software Engineer will partner with Distinguished and Staff Engineers to innovate, build, and enhance our core systems, identifying new opportunities to solve critical problems. You'll lead the strategy and execution of a technical roadmap, accelerating product delivery and unlocking new engineering capabilities within our database platform domain.This role is absolutely central to our mission: providing a robust, highly automated, and self-service Postgres DBaaS platform across GEICO. Your work will enable application teams to seamlessly provision, manage, and operate their own Postgres databases, shifting focus from manual operations to powerful automation.Position ResponsibilitiesAs a Senior Software Engineer, you will:Collaborate closely with product managers, team members, customers, and other engineering teams to tackle complex challenges in database platform developmentDevelop and execute the technical software development strategy for our Postgres DBaaS platform, focusing on self-service capabilities, business continuity and overall operational efficiencyBuild and refine self-service features that empower application teams to independently manage their databases, including performance tuning, failover, and data recoveryWork extensively with Kubernetes to deploy and manage Postgres workloads across our cloud infrastructure, with a deep understanding of persistent data requirements for containerized databasesBe accountable for the quality, usability, and performance of the Postgres DBaaS solutions you deliverConsistently share best practices and improve processes both within your team and across other engineering groupsQualificationsAdvanced knowledge of at least one modern OOP language such as C#, Go or PythonDeep, hands-on experience in complex system design and architectures, with a strong focus on scale, performance tuning, Docker, and KubernetesGood understanding in Postgres internals, encompassing performance optimization, query analysis, replication strategies, backup/restore, data integrity, and high availability configurationsExperience in architecting, designing and building automation, workflows, and distributed applicationsGood knowledge of Kubernetes, containers, and best practices for running stateful database workloads on KubernetesProven experience with Continuous Integration/Continuous Delivery (CI/CD) pipelines and automating software deploymentsHands-on experience with Infrastructure as Code (IaC) tools like TerraformStrong Test-Driven Development practices (e.g., unit, functional, integration, load, etc.)Understanding of security best practices (e.g., certificates, encryption, data privacy)Strong understanding of service integrations / communication standards (e.g., gRPC / REST)Excellent communication skillsExperience5+ years of professional experience in software development, platform architecture, and automation3+ years of experience with architecture and design of scalable and resilient systems3+ years of experience with Azure, AWS or hybrid data center environments2+ years of experience in open-source frameworks related to infrastructure or database managementEducationBachelor’s degree in computer science, Information Systems, or equivalent education or work experienceAnnual Salary$105,000.00 - $215,000.00The above annual salary range is a general guideline. Multiple factors are taken into consideration to arrive at the final hourly rate/ annual salary to be offered to the selected candidate. Factors include, but are not limited to, the scope and responsibilities of the role, the selected candidate’s work experience, education and training, the work location as well as market and business considerations.At this time, GEICO will not sponsor a new applicant for employment authorization for this position.The GEICO PledgeGreat Company: At GEICO, we help our customers through life’s twists and turns. Our mission is to protect people when they need it most and we’re constantly evolving to stay ahead of their needs.We’re an iconic brand that thrives on innovation, exceeding our customers’ expectations and enabling our collective success. From day one, you’ll take on exciting challenges that help you grow and collaborate with dynamic teams who want to make a positive impact on people’s lives.Great Careers: We offer a career where you can learn, grow, and thrive through personalized development programs, created with your career – and your potential – in mind. You’ll have access to industry leading training, certification assistance, career mentorship and coaching with supportive leaders at all levels.Great Culture: We foster an inclusive culture of shared success, rooted in integrity, a bias for action and a winning mindset. Grounded by our core values, we have an an established culture of caring, inclusion, and belonging, that values different perspectives. Our teams are led by dynamic, multi-faceted teams led by supportive leaders, driven by performance excellence and unified under a shared purpose.As part of our culture, we also offer employee engagement and recognition programs that reward the positive impact our work makes on the lives of our customers.Great Rewards: We offer compensation and benefits built to enhance your physical well-being, mental and emotional health and financial future.Comprehensive Total Rewards program that offers personalized coverage tailor-made for you and your family’s overall well-being.Financial benefits including market-competitive compensation; a 401K savings plan vested from day one that offers a 6% match; performance and recognition-based incentives; and tuition assistance.Access to additional benefits like mental healthcare as well as fertility and adoption assistance.Supports flexibility- We provide workplace flexibility as well as our GEICO Flex program, which offers the ability to work from anywhere in the US for up to four weeks per year.The equal employment opportunity policy of the GEICO Companies provides for a fair and equal employment opportunity for all associates and job applicants regardless of race, color, religious creed, national origin, ancestry, age, gender, pregnancy, sexual orientation, gender identity, marital status, familial status, disability or genetic information, in compliance with applicable federal, state and local law. GEICO hires and promotes individuals solely on the basis of their qualifications for the job to be filled.GEICO reasonably accommodates qualified individuals with disabilities to enable them to receive equal employment opportunity and/or perform the essential functions of the job, unless the accommodation would impose an undue hardship to the Company. This applies to all applicants and associates. GEICO also provides a work environment in which each associate is able to be productive and work to the best of their ability. We do not condone or tolerate an atmosphere of intimidation or harassment. We expect and require the cooperation of all associates in maintaining an atmosphere free from discrimination and harassment with mutual respect by and for all associates and applicants.\n        \n\n\n        \n            Show more\n          \n\n          \n\n\n\n        \n            Show less",
+      "salary": null,
+      "contact_info": {
+        "email": null,
+        "phone": null,
+        "contact_person": null
+      },
+      "seniority": "Mid-Senior level",
+      "employment_type": "Full-time",
+      "industry": "N/A",
+      "job_functions": [
+        "Engineering and Information Technology"
+      ]
+    },
+    "scraped_at": "2025-09-29T12:10:15.257328"
+  }
+]

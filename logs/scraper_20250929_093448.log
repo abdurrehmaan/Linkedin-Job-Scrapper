@@ -1,0 +1,5 @@
+2025-09-29 09:34:48,541 - LinkedInScraper - INFO - Created output directory: scraped_data
+2025-09-29 09:34:48,541 - LinkedInScraper - INFO - Starting job scraping for keywords: Software Engineer, location: London
+2025-09-29 09:34:48,541 - LinkedInScraper - DEBUG - Fetching jobs from URL: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=London&start=0&f_TPR=r3600
+2025-09-29 09:34:50,632 - LinkedInScraper - INFO - No more job cards found
+2025-09-29 09:34:50,633 - LinkedInScraper - WARNING - No jobs to save

@@ -1,0 +1,2024 @@
+2025-09-29 09:43:05,360 - INFO - Starting script with parameters: keywords='AI/ML Engineer', location='Islamabad, Pakistan', tpr=3600
+2025-09-29 09:43:05,360 - INFO - Starting LinkedIn job search for: AI/ML Engineer in Islamabad, Pakistan
+2025-09-29 09:43:06,198 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=AI/ML%20Engineer&location=Islamabad%2C%20Pakistan&f_TPR=r3600
+2025-09-29 09:43:06,960 - INFO - Search page status: 200
+2025-09-29 09:43:06,965 - INFO - Extracted geoId: None
+2025-09-29 09:43:06,965 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=AI/ML%20Engineer&location=Islamabad%2C%20Pakistan&start=0&f_TPR=r3600
+2025-09-29 09:43:07,331 - INFO - Job listings response length: 26
+2025-09-29 09:43:07,332 - INFO - Found 0 job cards
+2025-09-29 09:43:07,332 - WARNING - No job data was extracted
+2025-09-29 09:43:29,981 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=86400
+2025-09-29 09:43:29,981 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 09:43:30,406 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r86400
+2025-09-29 09:43:31,978 - INFO - Search page status: 200
+2025-09-29 09:43:31,988 - INFO - Extracted geoId: None
+2025-09-29 09:43:31,988 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r86400
+2025-09-29 09:43:32,643 - INFO - Job listings response length: 28010
+2025-09-29 09:43:32,652 - INFO - Found 10 job cards
+2025-09-29 09:43:32,655 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_094332.json
+2025-09-29 09:46:04,511 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=86400
+2025-09-29 09:46:04,511 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 09:46:04,936 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r86400
+2025-09-29 09:46:06,163 - INFO - Search page status: 200
+2025-09-29 09:46:06,169 - INFO - Extracted geoId: None
+2025-09-29 09:46:06,170 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r86400
+2025-09-29 09:46:06,819 - INFO - Job listings response length: 28012
+2025-09-29 09:46:06,825 - INFO - Found 10 job cards
+2025-09-29 09:46:06,825 - INFO - Processing 10 job listings...
+2025-09-29 09:46:06,826 - INFO - Processing job 1/10
+2025-09-29 09:46:06,826 - ERROR - Error fetching job details: name 'ScraperConfig' is not defined
+2025-09-29 09:46:06,827 - ERROR - Error fetching company details: name 'ScraperConfig' is not defined
+2025-09-29 09:46:06,885 - ERROR - An error occurred: name 'time' is not defined
+2025-09-29 09:46:06,886 - ERROR - Script failed: name 'time' is not defined
+2025-09-29 09:49:27,283 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=86400
+2025-09-29 09:49:27,283 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 09:49:27,727 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r86400
+2025-09-29 09:49:29,385 - INFO - Search page status: 200
+2025-09-29 09:49:29,399 - INFO - Extracted geoId: None
+2025-09-29 09:49:29,399 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r86400
+2025-09-29 09:49:30,249 - INFO - Job listings response length: 29293
+2025-09-29 09:49:30,256 - INFO - Found 10 job cards
+2025-09-29 09:49:30,256 - INFO - Processing 10 job listings...
+2025-09-29 09:49:30,256 - INFO - Processing job 1/10
+2025-09-29 09:49:31,575 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:32,905 - INFO - Processing job 2/10
+2025-09-29 09:49:34,271 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:35,491 - INFO - Processing job 3/10
+2025-09-29 09:49:38,503 - INFO - Processing job 4/10
+2025-09-29 09:49:39,094 - WARNING - Failed to fetch job details. Status: 429
+2025-09-29 09:49:39,414 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:41,377 - INFO - Processing job 5/10
+2025-09-29 09:49:43,299 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:44,942 - INFO - Processing job 6/10
+2025-09-29 09:49:46,765 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:48,204 - INFO - Processing job 7/10
+2025-09-29 09:49:50,279 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:51,356 - INFO - Processing job 8/10
+2025-09-29 09:49:53,112 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:54,227 - INFO - Processing job 9/10
+2025-09-29 09:49:55,723 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:57,581 - INFO - Processing job 10/10
+2025-09-29 09:49:58,976 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:49:58,980 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_094958.json
+2025-09-29 09:50:56,701 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=86400
+2025-09-29 09:50:56,701 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 09:50:57,167 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r86400
+2025-09-29 09:50:58,417 - INFO - Search page status: 200
+2025-09-29 09:50:58,423 - INFO - Extracted geoId: None
+2025-09-29 09:50:58,423 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r86400
+2025-09-29 09:50:59,010 - INFO - Job listings response length: 28030
+2025-09-29 09:50:59,022 - INFO - Found 10 job cards
+2025-09-29 09:50:59,023 - INFO - Processing 10 job listings...
+2025-09-29 09:50:59,023 - INFO - Processing job 1/10
+2025-09-29 09:51:05,156 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:51:06,376 - INFO - Processing job 2/10
+2025-09-29 09:51:12,348 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:51:13,767 - INFO - Processing job 3/10
+2025-09-29 09:51:25,041 - INFO - Processing job 4/10
+2025-09-29 09:51:34,180 - INFO - Processing job 5/10
+2025-09-29 09:51:41,534 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:51:42,677 - INFO - Processing job 6/10
+2025-09-29 09:51:49,909 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:51:51,113 - INFO - Processing job 7/10
+2025-09-29 09:52:00,832 - INFO - Processing job 8/10
+2025-09-29 09:52:11,067 - INFO - Processing job 9/10
+2025-09-29 09:52:17,937 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:52:19,917 - INFO - Processing job 10/10
+2025-09-29 09:52:28,635 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 09:52:28,645 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_095228.json
+2025-09-29 11:31:53,250 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=86400
+2025-09-29 11:31:53,251 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 11:32:02,551 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r86400
+2025-09-29 11:32:04,332 - INFO - Search page status: 200
+2025-09-29 11:32:04,338 - INFO - Extracted geoId: None
+2025-09-29 11:32:04,338 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r86400
+2025-09-29 11:32:04,966 - INFO - Job listings response length: 28039
+2025-09-29 11:32:04,974 - INFO - Found 10 job cards
+2025-09-29 11:32:04,974 - INFO - Processing 10 job listings...
+2025-09-29 11:32:04,974 - INFO - Processing job 1/10
+2025-09-29 11:32:12,842 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:32:14,719 - INFO - Processing job 2/10
+2025-09-29 11:32:20,032 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:32:21,420 - INFO - Processing job 3/10
+2025-09-29 11:32:26,880 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:32:28,751 - INFO - Processing job 4/10
+2025-09-29 11:32:34,724 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:32:36,347 - INFO - Processing job 5/10
+2025-09-29 11:32:43,954 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:32:45,655 - INFO - Processing job 6/10
+2025-09-29 11:32:53,123 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:32:54,899 - INFO - Processing job 7/10
+2025-09-29 11:33:00,949 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:33:02,302 - INFO - Processing job 8/10
+2025-09-29 11:33:10,194 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:33:11,740 - INFO - Processing job 9/10
+2025-09-29 11:33:19,790 - INFO - Processing job 10/10
+2025-09-29 11:33:27,551 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:33:27,554 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_113327.json
+2025-09-29 11:34:01,952 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=86400
+2025-09-29 11:34:01,952 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 11:34:02,330 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r86400
+2025-09-29 11:34:04,079 - INFO - Search page status: 200
+2025-09-29 11:34:04,085 - INFO - Extracted geoId: None
+2025-09-29 11:34:04,085 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r86400
+2025-09-29 11:34:04,740 - INFO - Job listings response length: 28051
+2025-09-29 11:34:04,748 - INFO - Found 10 job cards
+2025-09-29 11:34:04,748 - INFO - Processing 10 job listings...
+2025-09-29 11:34:04,749 - INFO - Processing job 1/10
+2025-09-29 11:34:11,570 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:34:13,382 - INFO - Processing job 2/10
+2025-09-29 11:34:19,779 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:34:20,921 - INFO - Processing job 3/10
+2025-09-29 11:34:28,115 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:34:29,728 - INFO - Processing job 4/10
+2025-09-29 11:34:37,685 - INFO - Processing job 5/10
+2025-09-29 11:34:44,677 - INFO - Processing job 6/10
+2025-09-29 11:34:51,712 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:34:52,980 - INFO - Processing job 7/10
+2025-09-29 11:34:59,191 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:35:00,938 - INFO - Processing job 8/10
+2025-09-29 11:35:10,472 - INFO - Processing job 9/10
+2025-09-29 11:35:18,238 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:35:19,658 - INFO - Processing job 10/10
+2025-09-29 11:35:26,489 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_113526.json
+2025-09-29 11:40:30,267 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=3600
+2025-09-29 11:40:30,267 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 11:40:30,701 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r3600
+2025-09-29 11:40:32,335 - INFO - Search page status: 200
+2025-09-29 11:40:32,341 - INFO - Extracted geoId: None
+2025-09-29 11:40:32,341 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r3600
+2025-09-29 11:40:32,952 - INFO - Job listings response length: 29975
+2025-09-29 11:40:32,958 - INFO - Found 10 job cards
+2025-09-29 11:40:32,959 - INFO - Processing 10 job listings...
+2025-09-29 11:40:32,959 - INFO - Processing job 1/10
+2025-09-29 11:40:39,708 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:40:41,313 - INFO - Processing job 2/10
+2025-09-29 11:40:48,247 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:40:50,018 - INFO - Processing job 3/10
+2025-09-29 11:40:56,014 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:40:57,131 - INFO - Processing job 4/10
+2025-09-29 11:41:16,143 - INFO - Processing job 5/10
+2025-09-29 11:41:23,257 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:41:24,322 - INFO - Processing job 6/10
+2025-09-29 11:41:33,384 - INFO - Processing job 7/10
+2025-09-29 11:41:39,630 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:41:40,822 - INFO - Processing job 8/10
+2025-09-29 11:41:47,384 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:41:48,823 - INFO - Processing job 9/10
+2025-09-29 11:41:56,324 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:41:57,793 - INFO - Processing job 10/10
+2025-09-29 11:42:06,434 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:42:06,437 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_114206.json
+2025-09-29 11:43:53,194 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=3600
+2025-09-29 11:43:53,195 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 11:43:53,611 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r3600
+2025-09-29 11:43:55,054 - INFO - Search page status: 200
+2025-09-29 11:43:55,065 - INFO - Extracted geoId: None
+2025-09-29 11:43:55,066 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r3600
+2025-09-29 11:43:55,742 - INFO - Job listings response length: 29982
+2025-09-29 11:43:55,755 - INFO - Found 10 job cards
+2025-09-29 11:43:55,755 - INFO - Processing 10 job listings...
+2025-09-29 11:43:55,756 - INFO - Processing job 1/10
+2025-09-29 11:44:03,701 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:44:05,014 - INFO - Processing job 2/10
+2025-09-29 11:44:11,398 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:44:13,012 - INFO - Processing job 3/10
+2025-09-29 11:44:19,119 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:44:20,201 - INFO - Processing job 4/10
+2025-09-29 11:44:29,818 - INFO - Processing job 5/10
+2025-09-29 11:44:41,489 - INFO - Processing job 6/10
+2025-09-29 11:44:52,328 - INFO - Processing job 7/10
+2025-09-29 11:44:59,736 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:45:01,310 - INFO - Processing job 8/10
+2025-09-29 11:45:10,059 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:45:11,627 - INFO - Processing job 9/10
+2025-09-29 11:45:20,569 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:45:22,023 - INFO - Processing job 10/10
+2025-09-29 11:45:28,759 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:45:28,766 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_114528.json
+2025-09-29 11:46:27,600 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=3600
+2025-09-29 11:46:27,601 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 11:46:27,602 - DEBUG - Using proactor: IocpProactor
+2025-09-29 11:46:28,062 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r3600
+2025-09-29 11:46:29,304 - INFO - Search page status: 200
+2025-09-29 11:46:29,311 - INFO - Extracted geoId: None
+2025-09-29 11:46:29,311 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r3600
+2025-09-29 11:46:29,931 - INFO - Job listings response length: 29986
+2025-09-29 11:46:29,938 - INFO - Found 10 job cards
+2025-09-29 11:46:29,939 - INFO - Processing 10 job listings...
+2025-09-29 11:46:29,939 - INFO - Processing job 1/10
+2025-09-29 11:46:29,939 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4290630139" data-impression-id="jobs-search-result-0" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="1" data-tracking-id="owmt6b+UYTpW5jD2GB7RLw==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139?position=1&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=owmt6b%2BUYTpW5jD2GB7RLw%3D%3D">
+  <span class="sr-only">
+   Front End Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGAlDnKnAUFoQ/company-logo_100_100/company-logo_100_100/0/1681827307317/prestige_staffing_logo?e=2147483647&amp;v=beta&amp;t=CxPalKGj_ktS3lId36zZ8x_1O-ysUulGi46PYCSD93U" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Front End Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/prestige-staffing?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Prestige Staffing
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    New York, NY
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    39 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:46:29,940 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139
+2025-09-29 11:46:33,557 - DEBUG - Fetching company info from: https://www.linkedin.com/company/prestige-staffing
+2025-09-29 11:46:35,999 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:46:36,000 - DEBUG - Successfully extracted data for: Front End Engineer at Prestige Staffing
+2025-09-29 11:46:37,736 - INFO - Processing job 2/10
+2025-09-29 11:46:37,737 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307877656" data-impression-id="jobs-search-result-1" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="2" data-tracking-id="9mdYrHLDxhnEytkz0RSGyQ==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656?position=2&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=9mdYrHLDxhnEytkz0RSGyQ%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGQHVLRBkVuOQ/company-logo_100_100/B4EZmDIuu5KcAQ-/0/1758841729110?e=2147483647&amp;v=beta&amp;t=vGVCx3kXWBhJp9UFE_eS3Sz1G7QecaeqTZxpNVwoJMc" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/brainzee?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Brainzee AI
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    New Jersey, United States
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    44 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:46:37,737 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656
+2025-09-29 11:46:42,544 - DEBUG - Fetching company info from: https://www.linkedin.com/company/brainzee
+2025-09-29 11:46:46,547 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:46:46,547 - DEBUG - Successfully extracted data for: Software Engineer at Brainzee AI
+2025-09-29 11:46:47,979 - INFO - Processing job 3/10
+2025-09-29 11:46:47,980 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4305304705" data-impression-id="jobs-search-result-2" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="3" data-tracking-id="OiCHOt6G6mYmtnEYR1P1sw==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705?position=3&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=OiCHOt6G6mYmtnEYR1P1sw%3D%3D">
+  <span class="sr-only">
+   Backend Engineer (New Grad) [32279]
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQHPao0B8uCJMA/company-logo_100_100/company-logo_100_100/0/1693216489946?e=2147483647&amp;v=beta&amp;t=Pq612RZumYxpq-BQFZUcf5CUoFZAYEEtLjt-m_hjIiQ" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Backend Engineer (New Grad) [32279]
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/stealthaistartup?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Stealth AI Startup
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    San Francisco Bay Area
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    15 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:46:47,981 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705
+2025-09-29 11:46:50,863 - DEBUG - Fetching company info from: https://www.linkedin.com/company/stealthaistartup
+2025-09-29 11:46:54,936 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:46:54,936 - DEBUG - Successfully extracted data for: Backend Engineer (New Grad) [32279] at Stealth AI Startup
+2025-09-29 11:46:56,930 - INFO - Processing job 4/10
+2025-09-29 11:46:56,931 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306343300" data-impression-id="jobs-search-result-3" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="4" data-tracking-id="4F46Vz7OmZX5ePEap5f2wg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/senior-software-engineer-at-annie-4306343300?position=4&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=4F46Vz7OmZX5ePEap5f2wg%3D%3D">
+  <span class="sr-only">
+   Senior Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQH8etQEU7RNZg/company-logo_100_100/company-logo_100_100/0/1729787950517/helloannie_logo?e=2147483647&amp;v=beta&amp;t=pyPLJwDQBYul9fQCe0O6N8Sgt-BfMOOLZYaOjyJR4nM" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Senior Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/helloannie?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Annie
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Lehi, UT
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:46:56,934 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/senior-software-engineer-at-annie-4306343300
+2025-09-29 11:47:01,263 - DEBUG - Fetching company info from: https://www.linkedin.com/company/helloannie
+2025-09-29 11:47:05,594 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:47:05,595 - DEBUG - Successfully extracted data for: Senior Software Engineer at Annie
+2025-09-29 11:47:07,524 - INFO - Processing job 5/10
+2025-09-29 11:47:07,525 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306352099" data-impression-id="jobs-search-result-4" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="5" data-tracking-id="Y07sTekeE42rZ9dwytdQlg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/full-stack-developer-at-clockhash-4306352099?position=5&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=Y07sTekeE42rZ9dwytdQlg%3D%3D">
+  <span class="sr-only">
+   Full Stack Developer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFfT-w5e1A__g/company-logo_100_100/company-logo_100_100/0/1701167372820/clockhash_logo?e=2147483647&amp;v=beta&amp;t=9VETR-w_Fzrkj7SX7xexj279n7rj-FaKmtBFIuUZF5g" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Full Stack Developer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://in.linkedin.com/company/clockhash?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    ClockHash
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    58 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:47:07,526 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/full-stack-developer-at-clockhash-4306352099
+2025-09-29 11:47:11,936 - DEBUG - Fetching company info from: https://in.linkedin.com/company/clockhash
+2025-09-29 11:47:15,954 - DEBUG - Successfully extracted data for: Full Stack Developer at ClockHash
+2025-09-29 11:47:17,738 - INFO - Processing job 6/10
+2025-09-29 11:47:17,738 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306333930" data-impression-id="jobs-search-result-5" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="6" data-tracking-id="F4ALUzRz55AGbHUs6W20XA==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-netsuite-at-techmantra-now-4306333930?position=6&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=F4ALUzRz55AGbHUs6W20XA%3D%3D">
+  <span class="sr-only">
+   Software Engineer - NetSuite
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/C4D0BAQEMcS5zZ2O7Pg/company-logo_100_100/company-logo_100_100/0/1646192327959/techmantra_now_llc_logo?e=2147483647&amp;v=beta&amp;t=mYn75_W430ASE9nkALli6LYMIwL17mssXy0t1QHkiy4" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer - NetSuite
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/techmantranow?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    TechMantra Now
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    San Jose, CA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:47:17,740 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-netsuite-at-techmantra-now-4306333930
+2025-09-29 11:47:21,822 - DEBUG - Fetching company info from: https://www.linkedin.com/company/techmantranow
+2025-09-29 11:47:24,280 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:47:24,280 - DEBUG - Successfully extracted data for: Software Engineer - NetSuite at TechMantra Now
+2025-09-29 11:47:25,854 - INFO - Processing job 7/10
+2025-09-29 11:47:25,855 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307856986" data-impression-id="jobs-search-result-6" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="7" data-tracking-id="YmU8Yb7uUG5fW2+2I736rA==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307856986?position=7&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=YmU8Yb7uUG5fW2%2B2I736rA%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFSp7eWinmffw/company-logo_100_100/B56Zk8u8FtHcAQ-/0/1757660562030/micro1_logo?e=2147483647&amp;v=beta&amp;t=jXZ7SR-XfJdxBANlyyDVt3DFF9jO5tRqi9EwGvenv8k" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/micro1?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    micro1
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    49 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:47:25,859 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307856986
+2025-09-29 11:47:30,628 - DEBUG - Fetching company info from: https://www.linkedin.com/company/micro1
+2025-09-29 11:47:34,583 - DEBUG - Successfully extracted data for: Software Engineer at micro1
+2025-09-29 11:47:36,575 - INFO - Processing job 8/10
+2025-09-29 11:47:36,575 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307874774" data-impression-id="jobs-search-result-7" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="8" data-tracking-id="FXBW15xatPD2aiLbh5C70Q==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307874774?position=8&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=FXBW15xatPD2aiLbh5C70Q%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFSp7eWinmffw/company-logo_100_100/B56Zk8u8FtHcAQ-/0/1757660562030/micro1_logo?e=2147483647&amp;v=beta&amp;t=jXZ7SR-XfJdxBANlyyDVt3DFF9jO5tRqi9EwGvenv8k" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/micro1?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    micro1
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    49 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:47:36,576 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307874774
+2025-09-29 11:47:41,160 - DEBUG - Fetching company info from: https://www.linkedin.com/company/micro1
+2025-09-29 11:47:43,686 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:47:43,687 - DEBUG - Successfully extracted data for: Software Engineer at micro1
+2025-09-29 11:47:45,278 - INFO - Processing job 9/10
+2025-09-29 11:47:45,279 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4290628223" data-impression-id="jobs-search-result-8" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="9" data-tracking-id="6C2DQgD5Mu/47NChA/YuEg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223?position=9&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=6C2DQgD5Mu%2F47NChA%2FYuEg%3D%3D">
+  <span class="sr-only">
+   Senior Software Engineer in Test
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGAlDnKnAUFoQ/company-logo_100_100/company-logo_100_100/0/1681827307317/prestige_staffing_logo?e=2147483647&amp;v=beta&amp;t=CxPalKGj_ktS3lId36zZ8x_1O-ysUulGi46PYCSD93U" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Senior Software Engineer in Test
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/prestige-staffing?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Prestige Staffing
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Alpharetta, GA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    39 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:47:45,281 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223
+2025-09-29 11:47:48,578 - DEBUG - Fetching company info from: https://www.linkedin.com/company/prestige-staffing
+2025-09-29 11:47:51,444 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:47:51,445 - DEBUG - Successfully extracted data for: Senior Software Engineer in Test at Prestige Staffing
+2025-09-29 11:47:53,159 - INFO - Processing job 10/10
+2025-09-29 11:47:53,160 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306004862" data-impression-id="jobs-search-result-9" data-reference-id="s/SvOCjm6bqkxNmTFHSq1Q==" data-row="10" data-tracking-id="C5h3YNfw59ljAQV+CzmAFw==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/dotnet-developer-at-mnr-consulting-services-4306004862?position=10&amp;pageNum=0&amp;refId=s%2FSvOCjm6bqkxNmTFHSq1Q%3D%3D&amp;trackingId=C5h3YNfw59ljAQV%2BCzmAFw%3D%3D">
+  <span class="sr-only">
+   Dotnet Developer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4D0BAQHHb7MShZiH2A/company-logo_100_100/B4DZUQmLaNG8AQ-/0/1739740198789/mnr_consulting_services_logo?e=2147483647&amp;v=beta&amp;t=OOpeAs4BbtIEnn4xdBVPo4VVtDpbkXddAbW3rb0XkAM" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Dotnet Developer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/mnr-consulting-services?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    MNR Consulting Services
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:47:53,163 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/dotnet-developer-at-mnr-consulting-services-4306004862
+2025-09-29 11:47:57,236 - DEBUG - Fetching company info from: https://www.linkedin.com/company/mnr-consulting-services
+2025-09-29 11:48:00,631 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:48:00,632 - DEBUG - Successfully extracted data for: Dotnet Developer at MNR Consulting Services
+2025-09-29 11:48:00,636 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_114800.json
+2025-09-29 11:50:41,380 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=3600
+2025-09-29 11:50:41,381 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 11:50:41,382 - DEBUG - Using proactor: IocpProactor
+2025-09-29 11:50:41,832 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r3600
+2025-09-29 11:50:43,014 - INFO - Search page status: 200
+2025-09-29 11:50:43,025 - INFO - Extracted geoId: None
+2025-09-29 11:50:43,026 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r3600
+2025-09-29 11:50:43,644 - INFO - Job listings response length: 29633
+2025-09-29 11:50:43,655 - INFO - Found 10 job cards
+2025-09-29 11:50:43,655 - INFO - Processing 10 job listings...
+2025-09-29 11:50:43,657 - INFO - Processing job 1/10
+2025-09-29 11:50:43,658 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4290630139" data-impression-id="jobs-search-result-0" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="1" data-tracking-id="H3NB8/vKW3MLlMe9YKT5BQ==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139?position=1&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=H3NB8%2FvKW3MLlMe9YKT5BQ%3D%3D">
+  <span class="sr-only">
+   Front End Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGAlDnKnAUFoQ/company-logo_100_100/company-logo_100_100/0/1681827307317/prestige_staffing_logo?e=2147483647&amp;v=beta&amp;t=CxPalKGj_ktS3lId36zZ8x_1O-ysUulGi46PYCSD93U" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Front End Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/prestige-staffing?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Prestige Staffing
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    New York, NY
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    43 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:50:43,664 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 43 minutes ago
+2025-09-29 11:50:43,664 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 43 minutes ago
+2025-09-29 11:50:43,665 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139
+2025-09-29 11:50:48,318 - DEBUG - Fetching company info from: https://www.linkedin.com/company/prestige-staffing
+2025-09-29 11:50:50,641 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:50:50,641 - DEBUG - Successfully extracted data for: Front End Engineer at Prestige Staffing
+2025-09-29 11:50:51,990 - INFO - Processing job 2/10
+2025-09-29 11:50:51,992 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307877656" data-impression-id="jobs-search-result-1" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="2" data-tracking-id="lDDHUL/NHlybY93dihV7bw==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656?position=2&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=lDDHUL%2FNHlybY93dihV7bw%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGQHVLRBkVuOQ/company-logo_100_100/B4EZmDIuu5KcAQ-/0/1758841729110?e=2147483647&amp;v=beta&amp;t=vGVCx3kXWBhJp9UFE_eS3Sz1G7QecaeqTZxpNVwoJMc" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/brainzee?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Brainzee AI
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    New Jersey, United States
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    48 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:50:51,993 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 48 minutes ago
+2025-09-29 11:50:51,993 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 48 minutes ago
+2025-09-29 11:50:51,993 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656
+2025-09-29 11:50:55,808 - DEBUG - Fetching company info from: https://www.linkedin.com/company/brainzee
+2025-09-29 11:50:59,217 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:50:59,217 - DEBUG - Successfully extracted data for: Software Engineer at Brainzee AI
+2025-09-29 11:51:00,685 - INFO - Processing job 3/10
+2025-09-29 11:51:00,685 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4305304705" data-impression-id="jobs-search-result-2" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="3" data-tracking-id="p5KzzJl/bYwp5tP0BoKygw==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705?position=3&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=p5KzzJl%2FbYwp5tP0BoKygw%3D%3D">
+  <span class="sr-only">
+   Backend Engineer (New Grad) [32279]
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQHPao0B8uCJMA/company-logo_100_100/company-logo_100_100/0/1693216489946?e=2147483647&amp;v=beta&amp;t=Pq612RZumYxpq-BQFZUcf5CUoFZAYEEtLjt-m_hjIiQ" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Backend Engineer (New Grad) [32279]
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/stealthaistartup?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Stealth AI Startup
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    San Francisco Bay Area
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    20 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:51:00,686 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 20 minutes ago
+2025-09-29 11:51:00,687 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 20 minutes ago
+2025-09-29 11:51:00,687 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705
+2025-09-29 11:51:05,443 - DEBUG - Fetching company info from: https://www.linkedin.com/company/stealthaistartup
+2025-09-29 11:51:09,130 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:51:09,130 - DEBUG - Successfully extracted data for: Backend Engineer (New Grad) [32279] at Stealth AI Startup
+2025-09-29 11:51:10,139 - INFO - Processing job 4/10
+2025-09-29 11:51:10,139 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306352099" data-impression-id="jobs-search-result-3" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="4" data-tracking-id="dR85BUMy7K2hPRzdRRYi5g==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/full-stack-developer-at-clockhash-4306352099?position=4&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=dR85BUMy7K2hPRzdRRYi5g%3D%3D">
+  <span class="sr-only">
+   Full Stack Developer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFfT-w5e1A__g/company-logo_100_100/company-logo_100_100/0/1701167372820/clockhash_logo?e=2147483647&amp;v=beta&amp;t=9VETR-w_Fzrkj7SX7xexj279n7rj-FaKmtBFIuUZF5g" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Full Stack Developer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://in.linkedin.com/company/clockhash?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    ClockHash
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:51:10,140 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 11:51:10,140 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 11:51:10,140 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/full-stack-developer-at-clockhash-4306352099
+2025-09-29 11:51:14,761 - DEBUG - Fetching company info from: https://in.linkedin.com/company/clockhash
+2025-09-29 11:51:20,350 - DEBUG - Successfully extracted data for: Full Stack Developer at ClockHash
+2025-09-29 11:51:21,499 - INFO - Processing job 5/10
+2025-09-29 11:51:21,499 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306343300" data-impression-id="jobs-search-result-4" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="5" data-tracking-id="7iQOKlCqxn0DB8rK4luSiQ==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/senior-software-engineer-at-annie-4306343300?position=5&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=7iQOKlCqxn0DB8rK4luSiQ%3D%3D">
+  <span class="sr-only">
+   Senior Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQH8etQEU7RNZg/company-logo_100_100/company-logo_100_100/0/1729787950517/helloannie_logo?e=2147483647&amp;v=beta&amp;t=pyPLJwDQBYul9fQCe0O6N8Sgt-BfMOOLZYaOjyJR4nM" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Senior Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/helloannie?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Annie
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Lehi, UT
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:51:21,500 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 11:51:21,501 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 11:51:21,501 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/senior-software-engineer-at-annie-4306343300
+2025-09-29 11:51:25,958 - DEBUG - Fetching company info from: https://www.linkedin.com/company/helloannie
+2025-09-29 11:51:29,862 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:51:29,863 - DEBUG - Successfully extracted data for: Senior Software Engineer at Annie
+2025-09-29 11:51:31,389 - INFO - Processing job 6/10
+2025-09-29 11:51:31,390 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306333930" data-impression-id="jobs-search-result-5" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="6" data-tracking-id="37uPXa7Qy5ugLce5t6dhHQ==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-netsuite-at-techmantra-now-4306333930?position=6&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=37uPXa7Qy5ugLce5t6dhHQ%3D%3D">
+  <span class="sr-only">
+   Software Engineer - NetSuite
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/C4D0BAQEMcS5zZ2O7Pg/company-logo_100_100/company-logo_100_100/0/1646192327959/techmantra_now_llc_logo?e=2147483647&amp;v=beta&amp;t=mYn75_W430ASE9nkALli6LYMIwL17mssXy0t1QHkiy4" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer - NetSuite
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/techmantranow?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    TechMantra Now
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    San Jose, CA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:51:31,392 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 11:51:31,393 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 11:51:31,393 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-netsuite-at-techmantra-now-4306333930
+2025-09-29 11:51:34,986 - DEBUG - Fetching company info from: https://www.linkedin.com/company/techmantranow
+2025-09-29 11:51:38,593 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:51:38,597 - DEBUG - Successfully extracted data for: Software Engineer - NetSuite at TechMantra Now
+2025-09-29 11:51:40,165 - INFO - Processing job 7/10
+2025-09-29 11:51:40,166 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307856986" data-impression-id="jobs-search-result-6" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="7" data-tracking-id="rPTxz4n+XCgh1GC7ehw8Sg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307856986?position=7&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=rPTxz4n%2BXCgh1GC7ehw8Sg%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFSp7eWinmffw/company-logo_100_100/B56Zk8u8FtHcAQ-/0/1757660562030/micro1_logo?e=2147483647&amp;v=beta&amp;t=jXZ7SR-XfJdxBANlyyDVt3DFF9jO5tRqi9EwGvenv8k" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/micro1?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    micro1
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    53 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:51:40,167 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 53 minutes ago
+2025-09-29 11:51:40,168 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 53 minutes ago
+2025-09-29 11:51:40,168 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307856986
+2025-09-29 11:51:45,142 - DEBUG - Fetching company info from: https://www.linkedin.com/company/micro1
+2025-09-29 11:51:49,339 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:51:49,342 - DEBUG - Successfully extracted data for: Software Engineer at micro1
+2025-09-29 11:51:50,440 - INFO - Processing job 8/10
+2025-09-29 11:51:50,442 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307874774" data-impression-id="jobs-search-result-7" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="8" data-tracking-id="WKZmJoOXOx67Rzj+CPrI2A==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307874774?position=8&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=WKZmJoOXOx67Rzj%2BCPrI2A%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFSp7eWinmffw/company-logo_100_100/B56Zk8u8FtHcAQ-/0/1757660562030/micro1_logo?e=2147483647&amp;v=beta&amp;t=jXZ7SR-XfJdxBANlyyDVt3DFF9jO5tRqi9EwGvenv8k" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/micro1?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    micro1
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    54 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:51:50,445 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 54 minutes ago
+2025-09-29 11:51:50,445 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 54 minutes ago
+2025-09-29 11:51:50,446 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307874774
+2025-09-29 11:51:54,656 - DEBUG - Fetching company info from: https://www.linkedin.com/company/micro1
+2025-09-29 11:51:58,164 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:51:58,165 - DEBUG - Successfully extracted data for: Software Engineer at micro1
+2025-09-29 11:51:59,567 - INFO - Processing job 9/10
+2025-09-29 11:51:59,571 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4290628223" data-impression-id="jobs-search-result-8" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="9" data-tracking-id="5heFVenzp4cuM3t+qsJb3g==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223?position=9&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=5heFVenzp4cuM3t%2BqsJb3g%3D%3D">
+  <span class="sr-only">
+   Senior Software Engineer in Test
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGAlDnKnAUFoQ/company-logo_100_100/company-logo_100_100/0/1681827307317/prestige_staffing_logo?e=2147483647&amp;v=beta&amp;t=CxPalKGj_ktS3lId36zZ8x_1O-ysUulGi46PYCSD93U" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Senior Software Engineer in Test
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/prestige-staffing?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Prestige Staffing
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Alpharetta, GA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    43 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:51:59,577 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 43 minutes ago
+2025-09-29 11:51:59,578 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 43 minutes ago
+2025-09-29 11:51:59,578 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223
+2025-09-29 11:52:03,744 - DEBUG - Fetching company info from: https://www.linkedin.com/company/prestige-staffing
+2025-09-29 11:52:06,659 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:52:06,660 - DEBUG - Successfully extracted data for: Senior Software Engineer in Test at Prestige Staffing
+2025-09-29 11:52:08,598 - INFO - Processing job 10/10
+2025-09-29 11:52:08,602 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306004862" data-impression-id="jobs-search-result-9" data-reference-id="+nGqRsWrsy55FrLvAj9ccw==" data-row="10" data-tracking-id="uQ/GiCnkFXOFzL6MlsnqCA==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/dotnet-developer-at-mnr-consulting-services-4306004862?position=10&amp;pageNum=0&amp;refId=%2BnGqRsWrsy55FrLvAj9ccw%3D%3D&amp;trackingId=uQ%2FGiCnkFXOFzL6MlsnqCA%3D%3D">
+  <span class="sr-only">
+   Dotnet Developer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4D0BAQHHb7MShZiH2A/company-logo_100_100/B4DZUQmLaNG8AQ-/0/1739740198789/mnr_consulting_services_logo?e=2147483647&amp;v=beta&amp;t=OOpeAs4BbtIEnn4xdBVPo4VVtDpbkXddAbW3rb0XkAM" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Dotnet Developer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/mnr-consulting-services?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    MNR Consulting Services
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:52:08,603 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 11:52:08,603 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 11:52:08,608 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/dotnet-developer-at-mnr-consulting-services-4306004862
+2025-09-29 11:52:12,209 - DEBUG - Fetching company info from: https://www.linkedin.com/company/mnr-consulting-services
+2025-09-29 11:52:15,790 - DEBUG - Successfully extracted data for: Dotnet Developer at MNR Consulting Services
+2025-09-29 11:52:15,795 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_115215.json
+2025-09-29 11:59:24,628 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=3600
+2025-09-29 11:59:24,628 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 11:59:24,628 - DEBUG - Using proactor: IocpProactor
+2025-09-29 11:59:31,902 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r3600
+2025-09-29 11:59:33,415 - INFO - Search page status: 200
+2025-09-29 11:59:33,423 - INFO - Extracted geoId: None
+2025-09-29 11:59:33,423 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r3600
+2025-09-29 11:59:34,082 - INFO - Job listings response length: 29621
+2025-09-29 11:59:34,091 - INFO - Found 10 job cards
+2025-09-29 11:59:34,091 - INFO - Processing 10 job listings...
+2025-09-29 11:59:34,091 - INFO - Processing job 1/10
+2025-09-29 11:59:34,092 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4290630139" data-impression-id="jobs-search-result-0" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="1" data-tracking-id="OJnzvgFdKvOOKv2+iidJ2g==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139?position=1&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=OJnzvgFdKvOOKv2%2BiidJ2g%3D%3D">
+  <span class="sr-only">
+   Front End Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGAlDnKnAUFoQ/company-logo_100_100/company-logo_100_100/0/1681827307317/prestige_staffing_logo?e=2147483647&amp;v=beta&amp;t=CxPalKGj_ktS3lId36zZ8x_1O-ysUulGi46PYCSD93U" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Front End Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/prestige-staffing?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Prestige Staffing
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    New York, NY
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    52 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:59:34,094 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 52 minutes ago
+2025-09-29 11:59:34,094 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 52 minutes ago
+2025-09-29 11:59:34,095 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139
+2025-09-29 11:59:38,919 - DEBUG - Fetching company info from: https://www.linkedin.com/company/prestige-staffing
+2025-09-29 11:59:42,385 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:59:42,386 - DEBUG - Successfully extracted data for: Front End Engineer at Prestige Staffing
+2025-09-29 11:59:43,403 - INFO - Processing job 2/10
+2025-09-29 11:59:43,404 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307877656" data-impression-id="jobs-search-result-1" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="2" data-tracking-id="lsHsHkYVehUfkhI7aMLlLA==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656?position=2&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=lsHsHkYVehUfkhI7aMLlLA%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGQHVLRBkVuOQ/company-logo_100_100/B4EZmDIuu5KcAQ-/0/1758841729110?e=2147483647&amp;v=beta&amp;t=vGVCx3kXWBhJp9UFE_eS3Sz1G7QecaeqTZxpNVwoJMc" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/brainzee?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Brainzee AI
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    New Jersey, United States
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    57 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:59:43,407 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 57 minutes ago
+2025-09-29 11:59:43,408 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 57 minutes ago
+2025-09-29 11:59:43,408 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656
+2025-09-29 11:59:48,113 - DEBUG - Fetching company info from: https://www.linkedin.com/company/brainzee
+2025-09-29 11:59:50,641 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 11:59:50,642 - DEBUG - Successfully extracted data for: Software Engineer at Brainzee AI
+2025-09-29 11:59:52,007 - INFO - Processing job 3/10
+2025-09-29 11:59:52,009 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4305304705" data-impression-id="jobs-search-result-2" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="3" data-tracking-id="6SOB+jolfgDQ2ka/WlP4KA==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705?position=3&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=6SOB%2BjolfgDQ2ka%2FWlP4KA%3D%3D">
+  <span class="sr-only">
+   Backend Engineer (New Grad) [32279]
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQHPao0B8uCJMA/company-logo_100_100/company-logo_100_100/0/1693216489946?e=2147483647&amp;v=beta&amp;t=Pq612RZumYxpq-BQFZUcf5CUoFZAYEEtLjt-m_hjIiQ" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Backend Engineer (New Grad) [32279]
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/stealthaistartup?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Stealth AI Startup
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    San Francisco Bay Area
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    28 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 11:59:52,012 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 28 minutes ago
+2025-09-29 11:59:52,013 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 28 minutes ago
+2025-09-29 11:59:52,013 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705
+2025-09-29 11:59:56,589 - DEBUG - Fetching company info from: https://www.linkedin.com/company/stealthaistartup
+2025-09-29 12:00:00,843 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:00:00,844 - DEBUG - Successfully extracted data for: Backend Engineer (New Grad) [32279] at Stealth AI Startup
+2025-09-29 12:00:01,897 - INFO - Processing job 4/10
+2025-09-29 12:00:01,897 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306343300" data-impression-id="jobs-search-result-3" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="4" data-tracking-id="DEii1Q9kngzFeOqvt72fsg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/senior-software-engineer-at-annie-4306343300?position=4&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=DEii1Q9kngzFeOqvt72fsg%3D%3D">
+  <span class="sr-only">
+   Senior Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQH8etQEU7RNZg/company-logo_100_100/company-logo_100_100/0/1729787950517/helloannie_logo?e=2147483647&amp;v=beta&amp;t=pyPLJwDQBYul9fQCe0O6N8Sgt-BfMOOLZYaOjyJR4nM" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Senior Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/helloannie?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Annie
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Lehi, UT
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:00:01,898 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:00:01,899 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:00:01,899 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/senior-software-engineer-at-annie-4306343300
+2025-09-29 12:00:06,436 - DEBUG - Fetching company info from: https://www.linkedin.com/company/helloannie
+2025-09-29 12:00:10,063 - DEBUG - Successfully extracted data for: Senior Software Engineer at Annie
+2025-09-29 12:00:11,294 - INFO - Processing job 5/10
+2025-09-29 12:00:11,295 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306352099" data-impression-id="jobs-search-result-4" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="5" data-tracking-id="XyDqtYlSLf3oBOp/C7EsZg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/full-stack-developer-at-clockhash-4306352099?position=5&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=XyDqtYlSLf3oBOp%2FC7EsZg%3D%3D">
+  <span class="sr-only">
+   Full Stack Developer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFfT-w5e1A__g/company-logo_100_100/company-logo_100_100/0/1701167372820/clockhash_logo?e=2147483647&amp;v=beta&amp;t=9VETR-w_Fzrkj7SX7xexj279n7rj-FaKmtBFIuUZF5g" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Full Stack Developer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://in.linkedin.com/company/clockhash?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    ClockHash
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:00:11,297 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:00:11,297 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:00:11,298 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/full-stack-developer-at-clockhash-4306352099
+2025-09-29 12:00:15,121 - DEBUG - Fetching company info from: https://in.linkedin.com/company/clockhash
+2025-09-29 12:00:19,749 - DEBUG - Successfully extracted data for: Full Stack Developer at ClockHash
+2025-09-29 12:00:20,879 - INFO - Processing job 6/10
+2025-09-29 12:00:20,880 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306333930" data-impression-id="jobs-search-result-5" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="6" data-tracking-id="hx96euO5705qmEfR7b6DzQ==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-netsuite-at-techmantra-now-4306333930?position=6&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=hx96euO5705qmEfR7b6DzQ%3D%3D">
+  <span class="sr-only">
+   Software Engineer - NetSuite
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/C4D0BAQEMcS5zZ2O7Pg/company-logo_100_100/company-logo_100_100/0/1646192327959/techmantra_now_llc_logo?e=2147483647&amp;v=beta&amp;t=mYn75_W430ASE9nkALli6LYMIwL17mssXy0t1QHkiy4" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer - NetSuite
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/techmantranow?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    TechMantra Now
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    San Jose, CA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:00:20,883 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:00:20,884 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:00:20,884 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-netsuite-at-techmantra-now-4306333930
+2025-09-29 12:00:24,798 - DEBUG - Fetching company info from: https://www.linkedin.com/company/techmantranow
+2025-09-29 12:00:28,799 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:00:28,799 - DEBUG - Successfully extracted data for: Software Engineer - NetSuite at TechMantra Now
+2025-09-29 12:00:30,672 - INFO - Processing job 7/10
+2025-09-29 12:00:30,672 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307856986" data-impression-id="jobs-search-result-6" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="7" data-tracking-id="MEBiTl7McDeC4mfCYbEO2w==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307856986?position=7&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=MEBiTl7McDeC4mfCYbEO2w%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFSp7eWinmffw/company-logo_100_100/B56Zk8u8FtHcAQ-/0/1757660562030/micro1_logo?e=2147483647&amp;v=beta&amp;t=jXZ7SR-XfJdxBANlyyDVt3DFF9jO5tRqi9EwGvenv8k" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/micro1?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    micro1
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:00:30,673 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:00:30,673 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:00:30,673 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307856986
+2025-09-29 12:00:34,622 - DEBUG - Fetching company info from: https://www.linkedin.com/company/micro1
+2025-09-29 12:00:38,862 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:00:38,862 - DEBUG - Successfully extracted data for: Software Engineer at micro1
+2025-09-29 12:00:40,326 - INFO - Processing job 8/10
+2025-09-29 12:00:40,328 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307874774" data-impression-id="jobs-search-result-7" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="8" data-tracking-id="ow2XACNpb05SeCS1USTaDQ==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307874774?position=8&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=ow2XACNpb05SeCS1USTaDQ%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQFSp7eWinmffw/company-logo_100_100/B56Zk8u8FtHcAQ-/0/1757660562030/micro1_logo?e=2147483647&amp;v=beta&amp;t=jXZ7SR-XfJdxBANlyyDVt3DFF9jO5tRqi9EwGvenv8k" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/micro1?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    micro1
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:00:40,329 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:00:40,329 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:00:40,329 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-micro1-4307874774
+2025-09-29 12:00:44,991 - DEBUG - Fetching company info from: https://www.linkedin.com/company/micro1
+2025-09-29 12:00:48,861 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:00:48,861 - DEBUG - Successfully extracted data for: Software Engineer at micro1
+2025-09-29 12:00:49,942 - INFO - Processing job 9/10
+2025-09-29 12:00:49,942 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4290628223" data-impression-id="jobs-search-result-8" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="9" data-tracking-id="BzsivqbPS7r7DuqfXHSMdA==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223?position=9&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=BzsivqbPS7r7DuqfXHSMdA%3D%3D">
+  <span class="sr-only">
+   Senior Software Engineer in Test
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGAlDnKnAUFoQ/company-logo_100_100/company-logo_100_100/0/1681827307317/prestige_staffing_logo?e=2147483647&amp;v=beta&amp;t=CxPalKGj_ktS3lId36zZ8x_1O-ysUulGi46PYCSD93U" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Senior Software Engineer in Test
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/prestige-staffing?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Prestige Staffing
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Alpharetta, GA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    52 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:00:49,943 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 52 minutes ago
+2025-09-29 12:00:49,943 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 52 minutes ago
+2025-09-29 12:00:49,943 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223
+2025-09-29 12:00:53,203 - DEBUG - Fetching company info from: https://www.linkedin.com/company/prestige-staffing
+2025-09-29 12:00:56,158 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:00:56,159 - DEBUG - Successfully extracted data for: Senior Software Engineer in Test at Prestige Staffing
+2025-09-29 12:00:57,701 - INFO - Processing job 10/10
+2025-09-29 12:00:57,702 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306004862" data-impression-id="jobs-search-result-9" data-reference-id="sDaKW+GoW3l5gu0U4O82SA==" data-row="10" data-tracking-id="X7F7CFJN1Q55iR7ylK/fwg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/dotnet-developer-at-mnr-consulting-services-4306004862?position=10&amp;pageNum=0&amp;refId=sDaKW%2BGoW3l5gu0U4O82SA%3D%3D&amp;trackingId=X7F7CFJN1Q55iR7ylK%2Ffwg%3D%3D">
+  <span class="sr-only">
+   Dotnet Developer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4D0BAQHHb7MShZiH2A/company-logo_100_100/B4DZUQmLaNG8AQ-/0/1739740198789/mnr_consulting_services_logo?e=2147483647&amp;v=beta&amp;t=OOpeAs4BbtIEnn4xdBVPo4VVtDpbkXddAbW3rb0XkAM" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Dotnet Developer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/mnr-consulting-services?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    MNR Consulting Services
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:00:57,703 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:00:57,704 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:00:57,704 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/dotnet-developer-at-mnr-consulting-services-4306004862
+2025-09-29 12:01:02,816 - DEBUG - Fetching company info from: https://www.linkedin.com/company/mnr-consulting-services
+2025-09-29 12:01:06,011 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:01:06,011 - DEBUG - Successfully extracted data for: Dotnet Developer at MNR Consulting Services
+2025-09-29 12:01:06,014 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_120106.json
+2025-09-29 12:08:42,131 - INFO - Starting script with parameters: keywords='Software Engineer', location='United States', tpr=3600
+2025-09-29 12:08:42,131 - INFO - Starting LinkedIn job search for: Software Engineer in United States
+2025-09-29 12:08:42,131 - DEBUG - Using proactor: IocpProactor
+2025-09-29 12:08:42,547 - INFO - Fetching search page: https://www.linkedin.com/jobs/search?keywords=Software%20Engineer&location=United%20States&f_TPR=r3600
+2025-09-29 12:08:44,007 - INFO - Search page status: 200
+2025-09-29 12:08:44,012 - INFO - Extracted geoId: None
+2025-09-29 12:08:44,012 - INFO - Fetching job listings: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software%20Engineer&location=United%20States&start=0&f_TPR=r3600
+2025-09-29 12:08:44,677 - INFO - Job listings response length: 30249
+2025-09-29 12:08:44,685 - INFO - Found 10 job cards
+2025-09-29 12:08:44,686 - INFO - Processing 10 job listings...
+2025-09-29 12:08:44,686 - INFO - Processing job 1/10
+2025-09-29 12:08:44,686 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4290630139" data-impression-id="jobs-search-result-0" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="1" data-tracking-id="Rz1InUUOwAD1QMOMZsQ+Mg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139?position=1&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=Rz1InUUOwAD1QMOMZsQ%2BMg%3D%3D">
+  <span class="sr-only">
+   Front End Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGAlDnKnAUFoQ/company-logo_100_100/company-logo_100_100/0/1681827307317/prestige_staffing_logo?e=2147483647&amp;v=beta&amp;t=CxPalKGj_ktS3lId36zZ8x_1O-ysUulGi46PYCSD93U" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Front End Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/prestige-staffing?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Prestige Staffing
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    New York, NY
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:08:44,687 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:08:44,688 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:08:44,688 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/front-end-engineer-at-prestige-staffing-4290630139
+2025-09-29 12:08:48,356 - DEBUG - Fetching company info from: https://www.linkedin.com/company/prestige-staffing
+2025-09-29 12:08:55,342 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:08:55,343 - DEBUG - Successfully extracted data for: Front End Engineer at Prestige Staffing
+2025-09-29 12:08:56,950 - INFO - Processing job 2/10
+2025-09-29 12:08:56,951 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307877656" data-impression-id="jobs-search-result-1" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="2" data-tracking-id="iEItiSeUl0BUwtL/R+Wn8Q==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656?position=2&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=iEItiSeUl0BUwtL%2FR%2BWn8Q%3D%3D">
+  <span class="sr-only">
+   Software Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGQHVLRBkVuOQ/company-logo_100_100/B4EZmDIuu5KcAQ-/0/1758841729110?e=2147483647&amp;v=beta&amp;t=vGVCx3kXWBhJp9UFE_eS3Sz1G7QecaeqTZxpNVwoJMc" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/brainzee?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Brainzee AI
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    New Jersey, United States
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:08:56,954 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:08:56,954 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:08:56,955 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-at-brainzee-ai-4307877656
+2025-09-29 12:09:00,976 - DEBUG - Fetching company info from: https://www.linkedin.com/company/brainzee
+2025-09-29 12:09:04,598 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:09:04,599 - DEBUG - Successfully extracted data for: Software Engineer at Brainzee AI
+2025-09-29 12:09:06,439 - INFO - Processing job 3/10
+2025-09-29 12:09:06,441 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4305304705" data-impression-id="jobs-search-result-2" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="3" data-tracking-id="tD9ePFEaS2mIYe0NQDlwFA==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705?position=3&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=tD9ePFEaS2mIYe0NQDlwFA%3D%3D">
+  <span class="sr-only">
+   Backend Engineer (New Grad) [32279]
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQHPao0B8uCJMA/company-logo_100_100/company-logo_100_100/0/1693216489946?e=2147483647&amp;v=beta&amp;t=Pq612RZumYxpq-BQFZUcf5CUoFZAYEEtLjt-m_hjIiQ" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Backend Engineer (New Grad) [32279]
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/stealthaistartup?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Stealth AI Startup
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    San Francisco Bay Area
+   </span>
+   <!-- -->
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    38 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:09:06,443 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 38 minutes ago
+2025-09-29 12:09:06,444 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 38 minutes ago
+2025-09-29 12:09:06,444 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/backend-engineer-new-grad-32279-at-stealth-ai-startup-4305304705
+2025-09-29 12:09:09,286 - DEBUG - Fetching company info from: https://www.linkedin.com/company/stealthaistartup
+2025-09-29 12:09:11,740 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:09:11,741 - DEBUG - Successfully extracted data for: Backend Engineer (New Grad) [32279] at Stealth AI Startup
+2025-09-29 12:09:13,241 - INFO - Processing job 4/10
+2025-09-29 12:09:13,243 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4307865897" data-impression-id="jobs-search-result-3" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="4" data-tracking-id="z99g2K6cUoL9UME272LeSA==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/full-stack-intern-at-rathnas-4307865897?position=4&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=z99g2K6cUoL9UME272LeSA%3D%3D">
+  <span class="sr-only">
+   Full stack intern
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQHr2HXLGIvRoA/company-logo_100_100/company-logo_100_100/0/1713403606091?e=2147483647&amp;v=beta&amp;t=cbwUX-VDmHh2CErOsF0pd7Bz8lCE-lImh_1eYqlhPzQ" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Full stack intern
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/rathnas?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Rathnas
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    United States
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    11 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:09:13,245 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 11 minutes ago
+2025-09-29 12:09:13,245 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 11 minutes ago
+2025-09-29 12:09:13,246 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/full-stack-intern-at-rathnas-4307865897
+2025-09-29 12:09:17,964 - DEBUG - Fetching company info from: https://www.linkedin.com/company/rathnas
+2025-09-29 12:09:20,996 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:09:20,996 - DEBUG - Successfully extracted data for: Full stack intern at Rathnas
+2025-09-29 12:09:22,467 - INFO - Processing job 5/10
+2025-09-29 12:09:22,468 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4290628223" data-impression-id="jobs-search-result-4" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="5" data-tracking-id="U4ZSRulgNr7xU/F+Hnac0A==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223?position=5&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=U4ZSRulgNr7xU%2FF%2BHnac0A%3D%3D">
+  <span class="sr-only">
+   Senior Software Engineer in Test
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGAlDnKnAUFoQ/company-logo_100_100/company-logo_100_100/0/1681827307317/prestige_staffing_logo?e=2147483647&amp;v=beta&amp;t=CxPalKGj_ktS3lId36zZ8x_1O-ysUulGi46PYCSD93U" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Senior Software Engineer in Test
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/prestige-staffing?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Prestige Staffing
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Alpharetta, GA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/3p1v0uhy7uq0cm5zdvzp4eo18" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Actively Hiring
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:09:22,470 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:09:22,471 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:09:22,471 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-at-prestige-staffing-4290628223
+2025-09-29 12:09:25,847 - DEBUG - Fetching company info from: https://www.linkedin.com/company/prestige-staffing
+2025-09-29 12:09:30,066 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:09:30,066 - DEBUG - Successfully extracted data for: Senior Software Engineer in Test at Prestige Staffing
+2025-09-29 12:09:31,784 - INFO - Processing job 6/10
+2025-09-29 12:09:31,785 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4305304788" data-impression-id="jobs-search-result-5" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="6" data-tracking-id="yMPNQmYW5yKFqry3jjUxBg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/software-engineer-1-with-aws-python-chicago-il-or-reston-va-at-comcast-4305304788?position=6&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=yMPNQmYW5yKFqry3jjUxBg%3D%3D">
+  <span class="sr-only">
+   Software Engineer 1 with AWS &amp; Python - Chicago, IL OR Reston, VA
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQG182hGpVK6UQ/company-logo_100_100/company-logo_100_100/0/1735837322548/comcast_logo?e=2147483647&amp;v=beta&amp;t=leSdTCJTKXxbat-qMlh5qhhqhs8kOXD7pTZLbGcbiwI" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Software Engineer 1 with AWS &amp; Python - Chicago, IL OR Reston, VA
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/comcast?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Comcast
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Chicago, IL
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    11 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:09:31,788 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 11 minutes ago
+2025-09-29 12:09:31,788 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 11 minutes ago
+2025-09-29 12:09:31,789 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/software-engineer-1-with-aws-python-chicago-il-or-reston-va-at-comcast-4305304788
+2025-09-29 12:09:36,892 - DEBUG - Fetching company info from: https://www.linkedin.com/company/comcast
+2025-09-29 12:09:40,142 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:09:40,143 - DEBUG - Successfully extracted data for: Software Engineer 1 with AWS & Python - Chicago, IL OR Reston, VA at Comcast
+2025-09-29 12:09:41,151 - INFO - Processing job 7/10
+2025-09-29 12:09:41,153 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4305302771" data-impression-id="jobs-search-result-6" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="7" data-tracking-id="2b58UuhGMIiZJTenJMXvQw==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/d%C3%A9veloppeur-python-at-levata-canada-4305302771?position=7&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=2b58UuhGMIiZJTenJMXvQw%3D%3D">
+  <span class="sr-only">
+   Développeur Python
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D560BAQETpMBTpg-MTg/company-logo_100_100/company-logo_100_100/0/1738179868601/levata_canada_logo?e=2147483647&amp;v=beta&amp;t=qGT4JVwaTcYTCOuFdSXV81ZjPlo2Pxz7bNurjFwMkfU" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Développeur Python
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://ca.linkedin.com/company/levata-canada?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Levata Canada
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Paris, VA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    15 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:09:41,156 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 15 minutes ago
+2025-09-29 12:09:41,157 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 15 minutes ago
+2025-09-29 12:09:41,157 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/d%C3%A9veloppeur-python-at-levata-canada-4305302771
+2025-09-29 12:09:45,650 - DEBUG - Fetching company info from: https://ca.linkedin.com/company/levata-canada
+2025-09-29 12:09:49,399 - DEBUG - Successfully extracted data for: Développeur Python at Levata Canada
+2025-09-29 12:09:51,156 - INFO - Processing job 8/10
+2025-09-29 12:09:51,157 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4305316413" data-impression-id="jobs-search-result-7" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="8" data-tracking-id="8i3E4vcpAR1Cqsz/5Eb4jQ==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/c%23-developer-front-office-trading-desk-at-infotron-4305316413?position=8&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=8i3E4vcpAR1Cqsz%2F5Eb4jQ%3D%3D">
+  <span class="sr-only">
+   C# Developer - Front Office Trading Desk
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/C560BAQG2WfAdJ7Ns3Q/company-logo_100_100/company-logo_100_100/0/1649182917388?e=2147483647&amp;v=beta&amp;t=_AaKwSf5ySPaJ-ZlGvdkv7Ol4J-ASMErcbBzYHKsxyY" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   C# Developer - Front Office Trading Desk
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/infotronsolutions?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    INFOTRON
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Manhattan, NY
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    15 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:09:51,159 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 15 minutes ago
+2025-09-29 12:09:51,159 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 15 minutes ago
+2025-09-29 12:09:51,161 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/c%23-developer-front-office-trading-desk-at-infotron-4305316413
+2025-09-29 12:09:54,558 - DEBUG - Fetching company info from: https://www.linkedin.com/company/infotronsolutions
+2025-09-29 12:09:57,223 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:09:57,223 - DEBUG - Successfully extracted data for: C# Developer - Front Office Trading Desk at INFOTRON
+2025-09-29 12:09:58,786 - INFO - Processing job 9/10
+2025-09-29 12:09:58,787 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4305314436" data-impression-id="jobs-search-result-8" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="9" data-tracking-id="alBnK9to46iVslZoM3nBpQ==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/early-career-system-integration-engineer-at-epiroc-4305314436?position=9&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=alBnK9to46iVslZoM3nBpQ%3D%3D">
+  <span class="sr-only">
+   Early Career - System Integration Engineer
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/C4D0BAQF6pNXWSqPWbw/company-logo_100_100/company-logo_100_100/0/1631304891437?e=2147483647&amp;v=beta&amp;t=7SI7JbvM4_usKCDEVmxIU-l3l08Vt2044T5-xEax6z8" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Early Career - System Integration Engineer
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://se.linkedin.com/company/epiroc?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    Epiroc
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Garland, TX
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    1 hour ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:09:58,791 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 1 hour ago
+2025-09-29 12:09:58,791 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 1 hour ago
+2025-09-29 12:09:58,794 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/early-career-system-integration-engineer-at-epiroc-4305314436
+2025-09-29 12:10:02,377 - DEBUG - Fetching company info from: https://se.linkedin.com/company/epiroc
+2025-09-29 12:10:07,222 - DEBUG - Successfully extracted data for: Early Career - System Integration Engineer at Epiroc
+2025-09-29 12:10:09,168 - INFO - Processing job 10/10
+2025-09-29 12:10:09,169 - DEBUG - Processing job card HTML: <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card" data-column="1" data-entity-urn="urn:li:jobPosting:4306357102" data-impression-id="jobs-search-result-9" data-reference-id="dbLnGZHIaNVRcDSt+W6tbg==" data-row="10" data-tracking-id="3UoOk10pPheS8bkoA8jKRg==">
+ <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2] outline-offset-[4px]" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_search-card" data-tracking-will-navigate="" href="https://www.linkedin.com/jobs/view/sr-software-engineer-postgres-kubernetes-go-c%23-remote-at-geico-4306357102?position=10&amp;pageNum=0&amp;refId=dbLnGZHIaNVRcDSt%2BW6tbg%3D%3D&amp;trackingId=3UoOk10pPheS8bkoA8jKRg%3D%3D">
+  <span class="sr-only">
+   Sr Software Engineer - (Postgres/Kubernetes/GO/C#) - REMOTE
+  </span>
+ </a>
+ <div class="search-entity-media">
+  <img alt="" class="artdeco-entity-image artdeco-entity-image--square-4" data-delayed-url="https://media.licdn.com/dms/image/v2/D4E0BAQGF25KGwu06pw/company-logo_100_100/company-logo_100_100/0/1728937460623/geico_logo?e=2147483647&amp;v=beta&amp;t=k1CcvYdPW230WUD4VRffwKd4tGPKmYocmWoWgnVJfY4" data-ghost-classes="artdeco-entity-image--ghost" data-ghost-url="https://static.licdn.com/aero-v1/sc/h/6puxblwmhnodu6fjircz4dn4h"/>
+ </div>
+ <div class="base-search-card__info">
+  <h3 class="base-search-card__title">
+   Sr Software Engineer - (Postgres/Kubernetes/GO/C#) - REMOTE
+  </h3>
+  <h4 class="base-search-card__subtitle">
+   <a class="hidden-nested-link" data-tracking-client-ingraph="" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" data-tracking-will-navigate="" href="https://www.linkedin.com/company/geico?trk=public_jobs_jserp-result_job-search-card-subtitle">
+    GEICO
+   </a>
+  </h4>
+  <!-- -->
+  <div class="base-search-card__metadata">
+   <span class="job-search-card__location">
+    Seattle, WA
+   </span>
+   <div class="job-posting-benefits text-sm">
+    <icon class="job-posting-benefits__icon" data-delayed-url="https://static.licdn.com/aero-v1/sc/h/8zmuwb93gzlb935fk4ao4z779" data-svg-class-name="job-posting-benefits__icon-svg">
+    </icon>
+    <span class="job-posting-benefits__text">
+     Be an early applicant
+     <!-- -->
+    </span>
+   </div>
+   <time class="job-search-card__listdate--new" datetime="2025-09-29">
+    27 minutes ago
+   </time>
+   <!-- -->
+  </div>
+ </div>
+ <!-- -->
+</div>
+
+2025-09-29 12:10:09,170 - DEBUG - Found date element. datetime: 2025-09-29, relative_time: 27 minutes ago
+2025-09-29 12:10:09,171 - DEBUG - Processed date - datetime: 2025-09-29, friendly: 27 minutes ago
+2025-09-29 12:10:09,171 - DEBUG - Fetching detailed job info from: https://www.linkedin.com/jobs/view/sr-software-engineer-postgres-kubernetes-go-c%23-remote-at-geico-4306357102
+2025-09-29 12:10:12,981 - DEBUG - Fetching company info from: https://www.linkedin.com/company/geico
+2025-09-29 12:10:15,257 - WARNING - Failed to fetch company details. Status: 999
+2025-09-29 12:10:15,258 - DEBUG - Successfully extracted data for: Sr Software Engineer - (Postgres/Kubernetes/GO/C#) - REMOTE at GEICO
+2025-09-29 12:10:15,267 - INFO - Successfully saved 10 jobs to linkedin_jobs_20250929_121015.json
